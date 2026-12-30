@@ -1,0 +1,409 @@
+{
+ "name": "colossus",
+ "canvas": [
+  600,
+  420
+ ],
+ "density": 2,
+ "foot": [
+  -128.0,
+  -202
+ ],
+ "ticksPerSecond": 60,
+ "glowing": [
+  "#2467cf",
+  "#2fa8ff",
+  "#58c4ff",
+  "#7fe6ff",
+  "#c8f8ff",
+  "#d6fbff",
+  "#ffffff"
+ ],
+ "animations": {
+  "idle": {
+   "sheet": "colossus_idle.png",
+   "normals": "colossus_idle_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 10,
+     "region": [
+      0,
+      0,
+      190,
+      305
+     ],
+     "offset": [
+      163,
+      98
+     ]
+    },
+    {
+     "ticks": 10,
+     "region": [
+      191,
+      0,
+      189,
+      304
+     ],
+     "offset": [
+      164,
+      99
+     ]
+    },
+    {
+     "ticks": 10,
+     "region": [
+      381,
+      0,
+      190,
+      320
+     ],
+     "offset": [
+      164,
+      83
+     ]
+    },
+    {
+     "ticks": 10,
+     "region": [
+      572,
+      0,
+      190,
+      318
+     ],
+     "offset": [
+      164,
+      85
+     ]
+    },
+    {
+     "ticks": 10,
+     "region": [
+      763,
+      0,
+      191,
+      312
+     ],
+     "offset": [
+      164,
+      91
+     ]
+    },
+    {
+     "ticks": 10,
+     "region": [
+      955,
+      0,
+      190,
+      312
+     ],
+     "offset": [
+      164,
+      91
+     ]
+    },
+    {
+     "ticks": 10,
+     "region": [
+      1146,
+      0,
+      190,
+      309
+     ],
+     "offset": [
+      164,
+      94
+     ]
+    },
+    {
+     "ticks": 10,
+     "region": [
+      1337,
+      0,
+      189,
+      310
+     ],
+     "offset": [
+      164,
+      93
+     ]
+    }
+   ]
+  },
+  "walk": {
+   "sheet": "colossus_walk.png",
+   "normals": "colossus_walk_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 9,
+     "region": [
+      0,
+      0,
+      183,
+      299
+     ],
+     "offset": [
+      165,
+      103
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      184,
+      0,
+      167,
+      295
+     ],
+     "offset": [
+      163,
+      107
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      352,
+      0,
+      164,
+      323
+     ],
+     "offset": [
+      170,
+      79
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      517,
+      0,
+      168,
+      327
+     ],
+     "offset": [
+      172,
+      75
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      686,
+      0,
+      189,
+      310
+     ],
+     "offset": [
+      165,
+      92
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      876,
+      0,
+      208,
+      306
+     ],
+     "offset": [
+      163,
+      96
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      1085,
+      0,
+      215,
+      312
+     ],
+     "offset": [
+      170,
+      90
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      1301,
+      0,
+      204,
+      317
+     ],
+     "offset": [
+      172,
+      85
+     ]
+    }
+   ]
+  },
+  "slam": {
+   "sheet": "colossus_slam.png",
+   "normals": "colossus_slam_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 6,
+     "region": [
+      0,
+      0,
+      260,
+      301
+     ],
+     "offset": [
+      149,
+      103
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      261,
+      0,
+      262,
+      380
+     ],
+     "offset": [
+      135,
+      22
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      524,
+      0,
+      219,
+      391
+     ],
+     "offset": [
+      119,
+      12
+     ]
+    },
+    {
+     "ticks": 14,
+     "region": [
+      744,
+      0,
+      225,
+      383
+     ],
+     "offset": [
+      112,
+      19
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      970,
+      0,
+      258,
+      296
+     ],
+     "offset": [
+      178,
+      108
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      1229,
+      0,
+      279,
+      286
+     ],
+     "offset": [
+      176,
+      116
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      1509,
+      0,
+      291,
+      294
+     ],
+     "offset": [
+      176,
+      126
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      1801,
+      0,
+      332,
+      285
+     ],
+     "offset": [
+      176,
+      135
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      2134,
+      0,
+      342,
+      287
+     ],
+     "offset": [
+      176,
+      133
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      2477,
+      0,
+      415,
+      289
+     ],
+     "offset": [
+      154,
+      131
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      2893,
+      0,
+      371,
+      300
+     ],
+     "offset": [
+      181,
+      120
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      3265,
+      0,
+      190,
+      291
+     ],
+     "offset": [
+      185,
+      112
+     ]
+    }
+   ]
+  }
+ }
+}

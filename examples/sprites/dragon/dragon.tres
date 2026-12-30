@@ -1,0 +1,165 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/dragon/dragon_idle.png" id="idle"]
+[ext_resource type="Texture2D" path="res://sprites/dragon/dragon_fire.png" id="fire"]
+[ext_resource type="Texture2D" path="res://sprites/dragon/dragon_fly.png" id="fly"]
+
+[sub_resource type="AtlasTexture" id="idle_0"]
+atlas = ExtResource("idle")
+region = Rect2(0, 0, 368, 274)
+margin = Rect2(39, 110, 312, 126)
+
+[sub_resource type="AtlasTexture" id="idle_1"]
+atlas = ExtResource("idle")
+region = Rect2(369, 0, 368, 276)
+margin = Rect2(39, 108, 312, 124)
+
+[sub_resource type="AtlasTexture" id="idle_2"]
+atlas = ExtResource("idle")
+region = Rect2(738, 0, 367, 281)
+margin = Rect2(39, 103, 313, 119)
+
+[sub_resource type="AtlasTexture" id="idle_3"]
+atlas = ExtResource("idle")
+region = Rect2(1106, 0, 366, 287)
+margin = Rect2(39, 97, 314, 113)
+
+[sub_resource type="AtlasTexture" id="idle_4"]
+atlas = ExtResource("idle")
+region = Rect2(1473, 0, 368, 289)
+margin = Rect2(39, 95, 312, 111)
+
+[sub_resource type="AtlasTexture" id="idle_5"]
+atlas = ExtResource("idle")
+region = Rect2(1842, 0, 371, 287)
+margin = Rect2(40, 97, 309, 113)
+
+[sub_resource type="AtlasTexture" id="idle_6"]
+atlas = ExtResource("idle")
+region = Rect2(2214, 0, 383, 281)
+margin = Rect2(39, 103, 297, 119)
+
+[sub_resource type="AtlasTexture" id="idle_7"]
+atlas = ExtResource("idle")
+region = Rect2(2598, 0, 368, 276)
+margin = Rect2(39, 108, 312, 124)
+
+[sub_resource type="AtlasTexture" id="fire_0"]
+atlas = ExtResource("fire")
+region = Rect2(0, 0, 354, 275)
+margin = Rect2(36, 109, 326, 125)
+
+[sub_resource type="AtlasTexture" id="fire_1"]
+atlas = ExtResource("fire")
+region = Rect2(355, 0, 417, 294)
+margin = Rect2(34, 90, 263, 106)
+
+[sub_resource type="AtlasTexture" id="fire_2"]
+atlas = ExtResource("fire")
+region = Rect2(773, 0, 359, 286)
+margin = Rect2(33, 98, 321, 114)
+
+[sub_resource type="AtlasTexture" id="fire_3"]
+atlas = ExtResource("fire")
+region = Rect2(1133, 0, 331, 267)
+margin = Rect2(32, 117, 349, 133)
+
+[sub_resource type="AtlasTexture" id="fire_4"]
+atlas = ExtResource("fire")
+region = Rect2(1465, 0, 492, 307)
+margin = Rect2(37, 80, 188, 93)
+
+[sub_resource type="AtlasTexture" id="fire_5"]
+atlas = ExtResource("fire")
+region = Rect2(1958, 0, 492, 321)
+margin = Rect2(43, 63, 188, 79)
+
+[sub_resource type="AtlasTexture" id="fire_6"]
+atlas = ExtResource("fire")
+region = Rect2(2451, 0, 555, 326)
+margin = Rect2(42, 58, 125, 74)
+
+[sub_resource type="AtlasTexture" id="fire_7"]
+atlas = ExtResource("fire")
+region = Rect2(3007, 0, 577, 321)
+margin = Rect2(47, 63, 103, 79)
+
+[sub_resource type="AtlasTexture" id="fire_8"]
+atlas = ExtResource("fire")
+region = Rect2(3585, 0, 548, 326)
+margin = Rect2(61, 58, 132, 74)
+
+[sub_resource type="AtlasTexture" id="fire_9"]
+atlas = ExtResource("fire")
+region = Rect2(4134, 0, 582, 321)
+margin = Rect2(44, 63, 98, 79)
+
+[sub_resource type="AtlasTexture" id="fire_10"]
+atlas = ExtResource("fire")
+region = Rect2(4717, 0, 527, 326)
+margin = Rect2(43, 58, 153, 74)
+
+[sub_resource type="AtlasTexture" id="fire_11"]
+atlas = ExtResource("fire")
+region = Rect2(5245, 0, 369, 303)
+margin = Rect2(58, 81, 311, 97)
+
+[sub_resource type="AtlasTexture" id="fire_12"]
+atlas = ExtResource("fire")
+region = Rect2(5615, 0, 388, 286)
+margin = Rect2(39, 98, 292, 114)
+
+[sub_resource type="AtlasTexture" id="fly_0"]
+atlas = ExtResource("fly")
+region = Rect2(0, 0, 391, 274)
+margin = Rect2(43, 122, 289, 126)
+
+[sub_resource type="AtlasTexture" id="fly_1"]
+atlas = ExtResource("fly")
+region = Rect2(392, 0, 390, 282)
+margin = Rect2(44, 107, 290, 118)
+
+[sub_resource type="AtlasTexture" id="fly_2"]
+atlas = ExtResource("fly")
+region = Rect2(783, 0, 391, 303)
+margin = Rect2(43, 79, 289, 97)
+
+[sub_resource type="AtlasTexture" id="fly_3"]
+atlas = ExtResource("fly")
+region = Rect2(1175, 0, 393, 363)
+margin = Rect2(41, 14, 287, 37)
+
+[sub_resource type="AtlasTexture" id="fly_4"]
+atlas = ExtResource("fly")
+region = Rect2(1569, 0, 393, 376)
+margin = Rect2(40, 0, 287, 24)
+
+[sub_resource type="AtlasTexture" id="fly_5"]
+atlas = ExtResource("fly")
+region = Rect2(1963, 0, 394, 391)
+margin = Rect2(39, 0, 286, 9)
+
+[sub_resource type="AtlasTexture" id="fly_6"]
+atlas = ExtResource("fly")
+region = Rect2(2358, 0, 394, 378)
+margin = Rect2(39, 8, 286, 22)
+
+[sub_resource type="AtlasTexture" id="fly_7"]
+atlas = ExtResource("fly")
+region = Rect2(2753, 0, 394, 336)
+margin = Rect2(40, 57, 286, 64)
+
+[sub_resource type="AtlasTexture" id="fly_8"]
+atlas = ExtResource("fly")
+region = Rect2(3148, 0, 393, 293)
+margin = Rect2(41, 105, 287, 107)
+
+[sub_resource type="AtlasTexture" id="fly_9"]
+atlas = ExtResource("fly")
+region = Rect2(3542, 0, 392, 276)
+margin = Rect2(42, 123, 288, 124)
+
+[resource]
+animations = [{"frames": [{"duration": 8.0, "texture": SubResource("idle_0")}, {"duration": 8.0, "texture": SubResource("idle_1")}, {"duration": 8.0, "texture": SubResource("idle_2")}, {"duration": 8.0, "texture": SubResource("idle_3")}, {"duration": 8.0, "texture": SubResource("idle_4")}, {"duration": 8.0, "texture": SubResource("idle_5")}, {"duration": 8.0, "texture": SubResource("idle_6")}, {"duration": 8.0, "texture": SubResource("idle_7")}], "loop": true, "name": &"idle", "speed": 60.0}, {"frames": [{"duration": 5.0, "texture": SubResource("fire_0")}, {"duration": 6.0, "texture": SubResource("fire_1")}, {"duration": 7.0, "texture": SubResource("fire_2")}, {"duration": 10.0, "texture": SubResource("fire_3")}, {"duration": 2.0, "texture": SubResource("fire_4")}, {"duration": 4.0, "texture": SubResource("fire_5")}, {"duration": 5.0, "texture": SubResource("fire_6")}, {"duration": 5.0, "texture": SubResource("fire_7")}, {"duration": 5.0, "texture": SubResource("fire_8")}, {"duration": 5.0, "texture": SubResource("fire_9")}, {"duration": 5.0, "texture": SubResource("fire_10")}, {"duration": 8.0, "texture": SubResource("fire_11")}, {"duration": 8.0, "texture": SubResource("fire_12")}], "loop": false, "name": &"fire", "speed": 60.0}, {"frames": [{"duration": 5.0, "texture": SubResource("fly_0")}, {"duration": 5.0, "texture": SubResource("fly_1")}, {"duration": 5.0, "texture": SubResource("fly_2")}, {"duration": 5.0, "texture": SubResource("fly_3")}, {"duration": 5.0, "texture": SubResource("fly_4")}, {"duration": 5.0, "texture": SubResource("fly_5")}, {"duration": 5.0, "texture": SubResource("fly_6")}, {"duration": 5.0, "texture": SubResource("fly_7")}, {"duration": 5.0, "texture": SubResource("fly_8")}, {"duration": 5.0, "texture": SubResource("fly_9")}], "loop": true, "name": &"fly", "speed": 60.0}]
+metadata/density = 2
+metadata/foot = Vector2(-136, -192)

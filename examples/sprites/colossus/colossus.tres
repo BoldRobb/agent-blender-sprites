@@ -1,0 +1,150 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/colossus/colossus_idle.png" id="idle"]
+[ext_resource type="Texture2D" path="res://sprites/colossus/colossus_walk.png" id="walk"]
+[ext_resource type="Texture2D" path="res://sprites/colossus/colossus_slam.png" id="slam"]
+
+[sub_resource type="AtlasTexture" id="idle_0"]
+atlas = ExtResource("idle")
+region = Rect2(0, 0, 190, 305)
+margin = Rect2(163, 98, 410, 115)
+
+[sub_resource type="AtlasTexture" id="idle_1"]
+atlas = ExtResource("idle")
+region = Rect2(191, 0, 189, 304)
+margin = Rect2(164, 99, 411, 116)
+
+[sub_resource type="AtlasTexture" id="idle_2"]
+atlas = ExtResource("idle")
+region = Rect2(381, 0, 190, 320)
+margin = Rect2(164, 83, 410, 100)
+
+[sub_resource type="AtlasTexture" id="idle_3"]
+atlas = ExtResource("idle")
+region = Rect2(572, 0, 190, 318)
+margin = Rect2(164, 85, 410, 102)
+
+[sub_resource type="AtlasTexture" id="idle_4"]
+atlas = ExtResource("idle")
+region = Rect2(763, 0, 191, 312)
+margin = Rect2(164, 91, 409, 108)
+
+[sub_resource type="AtlasTexture" id="idle_5"]
+atlas = ExtResource("idle")
+region = Rect2(955, 0, 190, 312)
+margin = Rect2(164, 91, 410, 108)
+
+[sub_resource type="AtlasTexture" id="idle_6"]
+atlas = ExtResource("idle")
+region = Rect2(1146, 0, 190, 309)
+margin = Rect2(164, 94, 410, 111)
+
+[sub_resource type="AtlasTexture" id="idle_7"]
+atlas = ExtResource("idle")
+region = Rect2(1337, 0, 189, 310)
+margin = Rect2(164, 93, 411, 110)
+
+[sub_resource type="AtlasTexture" id="walk_0"]
+atlas = ExtResource("walk")
+region = Rect2(0, 0, 183, 299)
+margin = Rect2(165, 103, 417, 121)
+
+[sub_resource type="AtlasTexture" id="walk_1"]
+atlas = ExtResource("walk")
+region = Rect2(184, 0, 167, 295)
+margin = Rect2(163, 107, 433, 125)
+
+[sub_resource type="AtlasTexture" id="walk_2"]
+atlas = ExtResource("walk")
+region = Rect2(352, 0, 164, 323)
+margin = Rect2(170, 79, 436, 97)
+
+[sub_resource type="AtlasTexture" id="walk_3"]
+atlas = ExtResource("walk")
+region = Rect2(517, 0, 168, 327)
+margin = Rect2(172, 75, 432, 93)
+
+[sub_resource type="AtlasTexture" id="walk_4"]
+atlas = ExtResource("walk")
+region = Rect2(686, 0, 189, 310)
+margin = Rect2(165, 92, 411, 110)
+
+[sub_resource type="AtlasTexture" id="walk_5"]
+atlas = ExtResource("walk")
+region = Rect2(876, 0, 208, 306)
+margin = Rect2(163, 96, 392, 114)
+
+[sub_resource type="AtlasTexture" id="walk_6"]
+atlas = ExtResource("walk")
+region = Rect2(1085, 0, 215, 312)
+margin = Rect2(170, 90, 385, 108)
+
+[sub_resource type="AtlasTexture" id="walk_7"]
+atlas = ExtResource("walk")
+region = Rect2(1301, 0, 204, 317)
+margin = Rect2(172, 85, 396, 103)
+
+[sub_resource type="AtlasTexture" id="slam_0"]
+atlas = ExtResource("slam")
+region = Rect2(0, 0, 260, 301)
+margin = Rect2(149, 103, 340, 119)
+
+[sub_resource type="AtlasTexture" id="slam_1"]
+atlas = ExtResource("slam")
+region = Rect2(261, 0, 262, 380)
+margin = Rect2(135, 22, 338, 40)
+
+[sub_resource type="AtlasTexture" id="slam_2"]
+atlas = ExtResource("slam")
+region = Rect2(524, 0, 219, 391)
+margin = Rect2(119, 12, 381, 29)
+
+[sub_resource type="AtlasTexture" id="slam_3"]
+atlas = ExtResource("slam")
+region = Rect2(744, 0, 225, 383)
+margin = Rect2(112, 19, 375, 37)
+
+[sub_resource type="AtlasTexture" id="slam_4"]
+atlas = ExtResource("slam")
+region = Rect2(970, 0, 258, 296)
+margin = Rect2(178, 108, 342, 124)
+
+[sub_resource type="AtlasTexture" id="slam_5"]
+atlas = ExtResource("slam")
+region = Rect2(1229, 0, 279, 286)
+margin = Rect2(176, 116, 321, 134)
+
+[sub_resource type="AtlasTexture" id="slam_6"]
+atlas = ExtResource("slam")
+region = Rect2(1509, 0, 291, 294)
+margin = Rect2(176, 126, 309, 126)
+
+[sub_resource type="AtlasTexture" id="slam_7"]
+atlas = ExtResource("slam")
+region = Rect2(1801, 0, 332, 285)
+margin = Rect2(176, 135, 268, 135)
+
+[sub_resource type="AtlasTexture" id="slam_8"]
+atlas = ExtResource("slam")
+region = Rect2(2134, 0, 342, 287)
+margin = Rect2(176, 133, 258, 133)
+
+[sub_resource type="AtlasTexture" id="slam_9"]
+atlas = ExtResource("slam")
+region = Rect2(2477, 0, 415, 289)
+margin = Rect2(154, 131, 185, 131)
+
+[sub_resource type="AtlasTexture" id="slam_10"]
+atlas = ExtResource("slam")
+region = Rect2(2893, 0, 371, 300)
+margin = Rect2(181, 120, 229, 120)
+
+[sub_resource type="AtlasTexture" id="slam_11"]
+atlas = ExtResource("slam")
+region = Rect2(3265, 0, 190, 291)
+margin = Rect2(185, 112, 410, 129)
+
+[resource]
+animations = [{"frames": [{"duration": 10.0, "texture": SubResource("idle_0")}, {"duration": 10.0, "texture": SubResource("idle_1")}, {"duration": 10.0, "texture": SubResource("idle_2")}, {"duration": 10.0, "texture": SubResource("idle_3")}, {"duration": 10.0, "texture": SubResource("idle_4")}, {"duration": 10.0, "texture": SubResource("idle_5")}, {"duration": 10.0, "texture": SubResource("idle_6")}, {"duration": 10.0, "texture": SubResource("idle_7")}], "loop": true, "name": &"idle", "speed": 60.0}, {"frames": [{"duration": 9.0, "texture": SubResource("walk_0")}, {"duration": 9.0, "texture": SubResource("walk_1")}, {"duration": 9.0, "texture": SubResource("walk_2")}, {"duration": 9.0, "texture": SubResource("walk_3")}, {"duration": 9.0, "texture": SubResource("walk_4")}, {"duration": 9.0, "texture": SubResource("walk_5")}, {"duration": 9.0, "texture": SubResource("walk_6")}, {"duration": 9.0, "texture": SubResource("walk_7")}], "loop": true, "name": &"walk", "speed": 60.0}, {"frames": [{"duration": 6.0, "texture": SubResource("slam_0")}, {"duration": 7.0, "texture": SubResource("slam_1")}, {"duration": 6.0, "texture": SubResource("slam_2")}, {"duration": 14.0, "texture": SubResource("slam_3")}, {"duration": 2.0, "texture": SubResource("slam_4")}, {"duration": 3.0, "texture": SubResource("slam_5")}, {"duration": 3.0, "texture": SubResource("slam_6")}, {"duration": 6.0, "texture": SubResource("slam_7")}, {"duration": 9.0, "texture": SubResource("slam_8")}, {"duration": 8.0, "texture": SubResource("slam_9")}, {"duration": 8.0, "texture": SubResource("slam_10")}, {"duration": 8.0, "texture": SubResource("slam_11")}], "loop": false, "name": &"slam", "speed": 60.0}]
+metadata/density = 2
+metadata/foot = Vector2(-128, -202)

@@ -1,0 +1,1011 @@
+{
+ "name": "duelist",
+ "canvas": [
+  500,
+  332
+ ],
+ "density": 2,
+ "foot": [
+  -109.0,
+  -146
+ ],
+ "ticksPerSecond": 60,
+ "glowing": [
+  "#8e1c38",
+  "#c2601e",
+  "#ffb340",
+  "#ffc04a",
+  "#ffe08a",
+  "#fff6d0",
+  "#fff8dc",
+  "#ffffff"
+ ],
+ "animations": {
+  "idle": {
+   "sheet": "duelist_idle.png",
+   "normals": "duelist_idle_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 7,
+     "region": [
+      0,
+      0,
+      173,
+      116
+     ],
+     "offset": [
+      135,
+      176
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      174,
+      0,
+      174,
+      116
+     ],
+     "offset": [
+      134,
+      176
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      349,
+      0,
+      175,
+      115
+     ],
+     "offset": [
+      133,
+      177
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      525,
+      0,
+      176,
+      114
+     ],
+     "offset": [
+      132,
+      178
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      702,
+      0,
+      174,
+      113
+     ],
+     "offset": [
+      133,
+      179
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      877,
+      0,
+      173,
+      113
+     ],
+     "offset": [
+      133,
+      179
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1051,
+      0,
+      173,
+      114
+     ],
+     "offset": [
+      132,
+      178
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1225,
+      0,
+      172,
+      116
+     ],
+     "offset": [
+      135,
+      176
+     ]
+    }
+   ]
+  },
+  "run": {
+   "sheet": "duelist_run.png",
+   "normals": "duelist_run_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 4,
+     "region": [
+      0,
+      0,
+      154,
+      123
+     ],
+     "offset": [
+      116,
+      171
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      155,
+      0,
+      153,
+      119
+     ],
+     "offset": [
+      116,
+      175
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      309,
+      0,
+      147,
+      116
+     ],
+     "offset": [
+      120,
+      174
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      457,
+      0,
+      143,
+      119
+     ],
+     "offset": [
+      128,
+      170
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      601,
+      0,
+      139,
+      122
+     ],
+     "offset": [
+      132,
+      171
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      741,
+      0,
+      141,
+      116
+     ],
+     "offset": [
+      130,
+      175
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      883,
+      0,
+      145,
+      117
+     ],
+     "offset": [
+      125,
+      174
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      1029,
+      0,
+      147,
+      119
+     ],
+     "offset": [
+      120,
+      170
+     ]
+    }
+   ]
+  },
+  "jump": {
+   "sheet": "duelist_jump.png",
+   "normals": "duelist_jump_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 3,
+     "region": [
+      0,
+      0,
+      144,
+      107
+     ],
+     "offset": [
+      126,
+      185
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      145,
+      0,
+      146,
+      93
+     ],
+     "offset": [
+      115,
+      199
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      292,
+      0,
+      118,
+      157
+     ],
+     "offset": [
+      136,
+      138
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      411,
+      0,
+      128,
+      155
+     ],
+     "offset": [
+      123,
+      139
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      540,
+      0,
+      135,
+      143
+     ],
+     "offset": [
+      116,
+      149
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      676,
+      0,
+      147,
+      111
+     ],
+     "offset": [
+      106,
+      153
+     ]
+    }
+   ]
+  },
+  "fall": {
+   "sheet": "duelist_fall.png",
+   "normals": "duelist_fall_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 4,
+     "region": [
+      0,
+      0,
+      141,
+      171
+     ],
+     "offset": [
+      117,
+      113
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      142,
+      0,
+      141,
+      171
+     ],
+     "offset": [
+      113,
+      112
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      284,
+      0,
+      141,
+      173
+     ],
+     "offset": [
+      113,
+      111
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      426,
+      0,
+      141,
+      174
+     ],
+     "offset": [
+      116,
+      111
+     ]
+    }
+   ]
+  },
+  "roll": {
+   "sheet": "duelist_roll.png",
+   "normals": "duelist_roll_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 3,
+     "region": [
+      0,
+      0,
+      166,
+      95
+     ],
+     "offset": [
+      134,
+      197
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      167,
+      0,
+      152,
+      93
+     ],
+     "offset": [
+      132,
+      201
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      320,
+      0,
+      158,
+      94
+     ],
+     "offset": [
+      98,
+      205
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      479,
+      0,
+      185,
+      87
+     ],
+     "offset": [
+      67,
+      212
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      665,
+      0,
+      144,
+      79
+     ],
+     "offset": [
+      116,
+      220
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      810,
+      0,
+      163,
+      99
+     ],
+     "offset": [
+      113,
+      196
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      974,
+      0,
+      156,
+      107
+     ],
+     "offset": [
+      108,
+      186
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      1131,
+      0,
+      131,
+      126
+     ],
+     "offset": [
+      150,
+      166
+     ]
+    }
+   ]
+  },
+  "combo": {
+   "sheet": "duelist_combo.png",
+   "normals": "duelist_combo_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 3,
+     "region": [
+      0,
+      0,
+      126,
+      169
+     ],
+     "offset": [
+      123,
+      123
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      127,
+      0,
+      165,
+      114
+     ],
+     "offset": [
+      82,
+      178
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      293,
+      0,
+      297,
+      193
+     ],
+     "offset": [
+      90,
+      99
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      591,
+      0,
+      242,
+      190
+     ],
+     "offset": [
+      170,
+      102
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      834,
+      0,
+      255,
+      177
+     ],
+     "offset": [
+      172,
+      115
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      1090,
+      0,
+      160,
+      109
+     ],
+     "offset": [
+      124,
+      183
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      1251,
+      0,
+      260,
+      164
+     ],
+     "offset": [
+      120,
+      128
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      1512,
+      0,
+      262,
+      213
+     ],
+     "offset": [
+      136,
+      78
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      1775,
+      0,
+      242,
+      209
+     ],
+     "offset": [
+      143,
+      83
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      2018,
+      0,
+      169,
+      103
+     ],
+     "offset": [
+      105,
+      191
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      2188,
+      0,
+      129,
+      188
+     ],
+     "offset": [
+      149,
+      106
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      2318,
+      0,
+      171,
+      234
+     ],
+     "offset": [
+      130,
+      59
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      2490,
+      0,
+      168,
+      158
+     ],
+     "offset": [
+      138,
+      117
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      2659,
+      0,
+      329,
+      224
+     ],
+     "offset": [
+      110,
+      80
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      2989,
+      0,
+      341,
+      182
+     ],
+     "offset": [
+      109,
+      116
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      3331,
+      0,
+      350,
+      179
+     ],
+     "offset": [
+      107,
+      114
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      3682,
+      0,
+      258,
+      112
+     ],
+     "offset": [
+      160,
+      179
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      3941,
+      0,
+      176,
+      115
+     ],
+     "offset": [
+      142,
+      177
+     ]
+    }
+   ]
+  },
+  "plunge": {
+   "sheet": "duelist_plunge.png",
+   "normals": "duelist_plunge_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 4,
+     "region": [
+      0,
+      0,
+      102,
+      223
+     ],
+     "offset": [
+      154,
+      50
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      103,
+      0,
+      171,
+      196
+     ],
+     "offset": [
+      152,
+      65
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      275,
+      0,
+      105,
+      214
+     ],
+     "offset": [
+      172,
+      76
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      381,
+      0,
+      117,
+      222
+     ],
+     "offset": [
+      170,
+      76
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      499,
+      0,
+      149,
+      211
+     ],
+     "offset": [
+      172,
+      114
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      649,
+      0,
+      175,
+      126
+     ],
+     "offset": [
+      159,
+      186
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      825,
+      0,
+      213,
+      135
+     ],
+     "offset": [
+      146,
+      166
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      1039,
+      0,
+      184,
+      114
+     ],
+     "offset": [
+      152,
+      178
+     ]
+    }
+   ]
+  },
+  "parry": {
+   "sheet": "duelist_parry.png",
+   "normals": "duelist_parry_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 4,
+     "region": [
+      0,
+      0,
+      172,
+      117
+     ],
+     "offset": [
+      135,
+      175
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      173,
+      0,
+      229,
+      210
+     ],
+     "offset": [
+      104,
+      82
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      403,
+      0,
+      252,
+      206
+     ],
+     "offset": [
+      89,
+      86
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      656,
+      0,
+      251,
+      210
+     ],
+     "offset": [
+      87,
+      82
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      908,
+      0,
+      245,
+      133
+     ],
+     "offset": [
+      93,
+      159
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      1154,
+      0,
+      121,
+      155
+     ],
+     "offset": [
+      131,
+      137
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      1276,
+      0,
+      151,
+      117
+     ],
+     "offset": [
+      139,
+      175
+     ]
+    }
+   ]
+  },
+  "hurt": {
+   "sheet": "duelist_hurt.png",
+   "normals": "duelist_hurt_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 4,
+     "region": [
+      0,
+      0,
+      129,
+      164
+     ],
+     "offset": [
+      137,
+      128
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      130,
+      0,
+      145,
+      164
+     ],
+     "offset": [
+      133,
+      127
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      276,
+      0,
+      175,
+      114
+     ],
+     "offset": [
+      135,
+      180
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      452,
+      0,
+      157,
+      116
+     ],
+     "offset": [
+      152,
+      177
+     ]
+    }
+   ]
+  }
+ }
+}

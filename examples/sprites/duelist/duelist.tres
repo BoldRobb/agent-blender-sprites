@@ -1,0 +1,371 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/duelist/duelist_idle.png" id="idle"]
+[ext_resource type="Texture2D" path="res://sprites/duelist/duelist_run.png" id="run"]
+[ext_resource type="Texture2D" path="res://sprites/duelist/duelist_jump.png" id="jump"]
+[ext_resource type="Texture2D" path="res://sprites/duelist/duelist_fall.png" id="fall"]
+[ext_resource type="Texture2D" path="res://sprites/duelist/duelist_roll.png" id="roll"]
+[ext_resource type="Texture2D" path="res://sprites/duelist/duelist_combo.png" id="combo"]
+[ext_resource type="Texture2D" path="res://sprites/duelist/duelist_plunge.png" id="plunge"]
+[ext_resource type="Texture2D" path="res://sprites/duelist/duelist_parry.png" id="parry"]
+[ext_resource type="Texture2D" path="res://sprites/duelist/duelist_hurt.png" id="hurt"]
+
+[sub_resource type="AtlasTexture" id="idle_0"]
+atlas = ExtResource("idle")
+region = Rect2(0, 0, 173, 116)
+margin = Rect2(135, 176, 327, 216)
+
+[sub_resource type="AtlasTexture" id="idle_1"]
+atlas = ExtResource("idle")
+region = Rect2(174, 0, 174, 116)
+margin = Rect2(134, 176, 326, 216)
+
+[sub_resource type="AtlasTexture" id="idle_2"]
+atlas = ExtResource("idle")
+region = Rect2(349, 0, 175, 115)
+margin = Rect2(133, 177, 325, 217)
+
+[sub_resource type="AtlasTexture" id="idle_3"]
+atlas = ExtResource("idle")
+region = Rect2(525, 0, 176, 114)
+margin = Rect2(132, 178, 324, 218)
+
+[sub_resource type="AtlasTexture" id="idle_4"]
+atlas = ExtResource("idle")
+region = Rect2(702, 0, 174, 113)
+margin = Rect2(133, 179, 326, 219)
+
+[sub_resource type="AtlasTexture" id="idle_5"]
+atlas = ExtResource("idle")
+region = Rect2(877, 0, 173, 113)
+margin = Rect2(133, 179, 327, 219)
+
+[sub_resource type="AtlasTexture" id="idle_6"]
+atlas = ExtResource("idle")
+region = Rect2(1051, 0, 173, 114)
+margin = Rect2(132, 178, 327, 218)
+
+[sub_resource type="AtlasTexture" id="idle_7"]
+atlas = ExtResource("idle")
+region = Rect2(1225, 0, 172, 116)
+margin = Rect2(135, 176, 328, 216)
+
+[sub_resource type="AtlasTexture" id="run_0"]
+atlas = ExtResource("run")
+region = Rect2(0, 0, 154, 123)
+margin = Rect2(116, 171, 346, 209)
+
+[sub_resource type="AtlasTexture" id="run_1"]
+atlas = ExtResource("run")
+region = Rect2(155, 0, 153, 119)
+margin = Rect2(116, 175, 347, 213)
+
+[sub_resource type="AtlasTexture" id="run_2"]
+atlas = ExtResource("run")
+region = Rect2(309, 0, 147, 116)
+margin = Rect2(120, 174, 353, 216)
+
+[sub_resource type="AtlasTexture" id="run_3"]
+atlas = ExtResource("run")
+region = Rect2(457, 0, 143, 119)
+margin = Rect2(128, 170, 357, 213)
+
+[sub_resource type="AtlasTexture" id="run_4"]
+atlas = ExtResource("run")
+region = Rect2(601, 0, 139, 122)
+margin = Rect2(132, 171, 361, 210)
+
+[sub_resource type="AtlasTexture" id="run_5"]
+atlas = ExtResource("run")
+region = Rect2(741, 0, 141, 116)
+margin = Rect2(130, 175, 359, 216)
+
+[sub_resource type="AtlasTexture" id="run_6"]
+atlas = ExtResource("run")
+region = Rect2(883, 0, 145, 117)
+margin = Rect2(125, 174, 355, 215)
+
+[sub_resource type="AtlasTexture" id="run_7"]
+atlas = ExtResource("run")
+region = Rect2(1029, 0, 147, 119)
+margin = Rect2(120, 170, 353, 213)
+
+[sub_resource type="AtlasTexture" id="jump_0"]
+atlas = ExtResource("jump")
+region = Rect2(0, 0, 144, 107)
+margin = Rect2(126, 185, 356, 225)
+
+[sub_resource type="AtlasTexture" id="jump_1"]
+atlas = ExtResource("jump")
+region = Rect2(145, 0, 146, 93)
+margin = Rect2(115, 199, 354, 239)
+
+[sub_resource type="AtlasTexture" id="jump_2"]
+atlas = ExtResource("jump")
+region = Rect2(292, 0, 118, 157)
+margin = Rect2(136, 138, 382, 175)
+
+[sub_resource type="AtlasTexture" id="jump_3"]
+atlas = ExtResource("jump")
+region = Rect2(411, 0, 128, 155)
+margin = Rect2(123, 139, 372, 177)
+
+[sub_resource type="AtlasTexture" id="jump_4"]
+atlas = ExtResource("jump")
+region = Rect2(540, 0, 135, 143)
+margin = Rect2(116, 149, 365, 189)
+
+[sub_resource type="AtlasTexture" id="jump_5"]
+atlas = ExtResource("jump")
+region = Rect2(676, 0, 147, 111)
+margin = Rect2(106, 153, 353, 221)
+
+[sub_resource type="AtlasTexture" id="fall_0"]
+atlas = ExtResource("fall")
+region = Rect2(0, 0, 141, 171)
+margin = Rect2(117, 113, 359, 161)
+
+[sub_resource type="AtlasTexture" id="fall_1"]
+atlas = ExtResource("fall")
+region = Rect2(142, 0, 141, 171)
+margin = Rect2(113, 112, 359, 161)
+
+[sub_resource type="AtlasTexture" id="fall_2"]
+atlas = ExtResource("fall")
+region = Rect2(284, 0, 141, 173)
+margin = Rect2(113, 111, 359, 159)
+
+[sub_resource type="AtlasTexture" id="fall_3"]
+atlas = ExtResource("fall")
+region = Rect2(426, 0, 141, 174)
+margin = Rect2(116, 111, 359, 158)
+
+[sub_resource type="AtlasTexture" id="roll_0"]
+atlas = ExtResource("roll")
+region = Rect2(0, 0, 166, 95)
+margin = Rect2(134, 197, 334, 237)
+
+[sub_resource type="AtlasTexture" id="roll_1"]
+atlas = ExtResource("roll")
+region = Rect2(167, 0, 152, 93)
+margin = Rect2(132, 201, 348, 239)
+
+[sub_resource type="AtlasTexture" id="roll_2"]
+atlas = ExtResource("roll")
+region = Rect2(320, 0, 158, 94)
+margin = Rect2(98, 205, 342, 238)
+
+[sub_resource type="AtlasTexture" id="roll_3"]
+atlas = ExtResource("roll")
+region = Rect2(479, 0, 185, 87)
+margin = Rect2(67, 212, 315, 245)
+
+[sub_resource type="AtlasTexture" id="roll_4"]
+atlas = ExtResource("roll")
+region = Rect2(665, 0, 144, 79)
+margin = Rect2(116, 220, 356, 253)
+
+[sub_resource type="AtlasTexture" id="roll_5"]
+atlas = ExtResource("roll")
+region = Rect2(810, 0, 163, 99)
+margin = Rect2(113, 196, 337, 233)
+
+[sub_resource type="AtlasTexture" id="roll_6"]
+atlas = ExtResource("roll")
+region = Rect2(974, 0, 156, 107)
+margin = Rect2(108, 186, 344, 225)
+
+[sub_resource type="AtlasTexture" id="roll_7"]
+atlas = ExtResource("roll")
+region = Rect2(1131, 0, 131, 126)
+margin = Rect2(150, 166, 369, 206)
+
+[sub_resource type="AtlasTexture" id="combo_0"]
+atlas = ExtResource("combo")
+region = Rect2(0, 0, 126, 169)
+margin = Rect2(123, 123, 374, 163)
+
+[sub_resource type="AtlasTexture" id="combo_1"]
+atlas = ExtResource("combo")
+region = Rect2(127, 0, 165, 114)
+margin = Rect2(82, 178, 335, 218)
+
+[sub_resource type="AtlasTexture" id="combo_2"]
+atlas = ExtResource("combo")
+region = Rect2(293, 0, 297, 193)
+margin = Rect2(90, 99, 203, 139)
+
+[sub_resource type="AtlasTexture" id="combo_3"]
+atlas = ExtResource("combo")
+region = Rect2(591, 0, 242, 190)
+margin = Rect2(170, 102, 258, 142)
+
+[sub_resource type="AtlasTexture" id="combo_4"]
+atlas = ExtResource("combo")
+region = Rect2(834, 0, 255, 177)
+margin = Rect2(172, 115, 245, 155)
+
+[sub_resource type="AtlasTexture" id="combo_5"]
+atlas = ExtResource("combo")
+region = Rect2(1090, 0, 160, 109)
+margin = Rect2(124, 183, 340, 223)
+
+[sub_resource type="AtlasTexture" id="combo_6"]
+atlas = ExtResource("combo")
+region = Rect2(1251, 0, 260, 164)
+margin = Rect2(120, 128, 240, 168)
+
+[sub_resource type="AtlasTexture" id="combo_7"]
+atlas = ExtResource("combo")
+region = Rect2(1512, 0, 262, 213)
+margin = Rect2(136, 78, 238, 119)
+
+[sub_resource type="AtlasTexture" id="combo_8"]
+atlas = ExtResource("combo")
+region = Rect2(1775, 0, 242, 209)
+margin = Rect2(143, 83, 258, 123)
+
+[sub_resource type="AtlasTexture" id="combo_9"]
+atlas = ExtResource("combo")
+region = Rect2(2018, 0, 169, 103)
+margin = Rect2(105, 191, 331, 229)
+
+[sub_resource type="AtlasTexture" id="combo_10"]
+atlas = ExtResource("combo")
+region = Rect2(2188, 0, 129, 188)
+margin = Rect2(149, 106, 371, 144)
+
+[sub_resource type="AtlasTexture" id="combo_11"]
+atlas = ExtResource("combo")
+region = Rect2(2318, 0, 171, 234)
+margin = Rect2(130, 59, 329, 98)
+
+[sub_resource type="AtlasTexture" id="combo_12"]
+atlas = ExtResource("combo")
+region = Rect2(2490, 0, 168, 158)
+margin = Rect2(138, 117, 332, 174)
+
+[sub_resource type="AtlasTexture" id="combo_13"]
+atlas = ExtResource("combo")
+region = Rect2(2659, 0, 329, 224)
+margin = Rect2(110, 80, 171, 108)
+
+[sub_resource type="AtlasTexture" id="combo_14"]
+atlas = ExtResource("combo")
+region = Rect2(2989, 0, 341, 182)
+margin = Rect2(109, 116, 159, 150)
+
+[sub_resource type="AtlasTexture" id="combo_15"]
+atlas = ExtResource("combo")
+region = Rect2(3331, 0, 350, 179)
+margin = Rect2(107, 114, 150, 153)
+
+[sub_resource type="AtlasTexture" id="combo_16"]
+atlas = ExtResource("combo")
+region = Rect2(3682, 0, 258, 112)
+margin = Rect2(160, 179, 242, 220)
+
+[sub_resource type="AtlasTexture" id="combo_17"]
+atlas = ExtResource("combo")
+region = Rect2(3941, 0, 176, 115)
+margin = Rect2(142, 177, 324, 217)
+
+[sub_resource type="AtlasTexture" id="plunge_0"]
+atlas = ExtResource("plunge")
+region = Rect2(0, 0, 102, 223)
+margin = Rect2(154, 50, 398, 109)
+
+[sub_resource type="AtlasTexture" id="plunge_1"]
+atlas = ExtResource("plunge")
+region = Rect2(103, 0, 171, 196)
+margin = Rect2(152, 65, 329, 136)
+
+[sub_resource type="AtlasTexture" id="plunge_2"]
+atlas = ExtResource("plunge")
+region = Rect2(275, 0, 105, 214)
+margin = Rect2(172, 76, 395, 118)
+
+[sub_resource type="AtlasTexture" id="plunge_3"]
+atlas = ExtResource("plunge")
+region = Rect2(381, 0, 117, 222)
+margin = Rect2(170, 76, 383, 110)
+
+[sub_resource type="AtlasTexture" id="plunge_4"]
+atlas = ExtResource("plunge")
+region = Rect2(499, 0, 149, 211)
+margin = Rect2(172, 114, 351, 121)
+
+[sub_resource type="AtlasTexture" id="plunge_5"]
+atlas = ExtResource("plunge")
+region = Rect2(649, 0, 175, 126)
+margin = Rect2(159, 186, 325, 206)
+
+[sub_resource type="AtlasTexture" id="plunge_6"]
+atlas = ExtResource("plunge")
+region = Rect2(825, 0, 213, 135)
+margin = Rect2(146, 166, 287, 197)
+
+[sub_resource type="AtlasTexture" id="plunge_7"]
+atlas = ExtResource("plunge")
+region = Rect2(1039, 0, 184, 114)
+margin = Rect2(152, 178, 316, 218)
+
+[sub_resource type="AtlasTexture" id="parry_0"]
+atlas = ExtResource("parry")
+region = Rect2(0, 0, 172, 117)
+margin = Rect2(135, 175, 328, 215)
+
+[sub_resource type="AtlasTexture" id="parry_1"]
+atlas = ExtResource("parry")
+region = Rect2(173, 0, 229, 210)
+margin = Rect2(104, 82, 271, 122)
+
+[sub_resource type="AtlasTexture" id="parry_2"]
+atlas = ExtResource("parry")
+region = Rect2(403, 0, 252, 206)
+margin = Rect2(89, 86, 248, 126)
+
+[sub_resource type="AtlasTexture" id="parry_3"]
+atlas = ExtResource("parry")
+region = Rect2(656, 0, 251, 210)
+margin = Rect2(87, 82, 249, 122)
+
+[sub_resource type="AtlasTexture" id="parry_4"]
+atlas = ExtResource("parry")
+region = Rect2(908, 0, 245, 133)
+margin = Rect2(93, 159, 255, 199)
+
+[sub_resource type="AtlasTexture" id="parry_5"]
+atlas = ExtResource("parry")
+region = Rect2(1154, 0, 121, 155)
+margin = Rect2(131, 137, 379, 177)
+
+[sub_resource type="AtlasTexture" id="parry_6"]
+atlas = ExtResource("parry")
+region = Rect2(1276, 0, 151, 117)
+margin = Rect2(139, 175, 349, 215)
+
+[sub_resource type="AtlasTexture" id="hurt_0"]
+atlas = ExtResource("hurt")
+region = Rect2(0, 0, 129, 164)
+margin = Rect2(137, 128, 371, 168)
+
+[sub_resource type="AtlasTexture" id="hurt_1"]
+atlas = ExtResource("hurt")
+region = Rect2(130, 0, 145, 164)
+margin = Rect2(133, 127, 355, 168)
+
+[sub_resource type="AtlasTexture" id="hurt_2"]
+atlas = ExtResource("hurt")
+region = Rect2(276, 0, 175, 114)
+margin = Rect2(135, 180, 325, 218)
+
+[sub_resource type="AtlasTexture" id="hurt_3"]
+atlas = ExtResource("hurt")
+region = Rect2(452, 0, 157, 116)
+margin = Rect2(152, 177, 343, 216)
+
+[resource]
+animations = [{"frames": [{"duration": 7.0, "texture": SubResource("idle_0")}, {"duration": 7.0, "texture": SubResource("idle_1")}, {"duration": 7.0, "texture": SubResource("idle_2")}, {"duration": 7.0, "texture": SubResource("idle_3")}, {"duration": 7.0, "texture": SubResource("idle_4")}, {"duration": 7.0, "texture": SubResource("idle_5")}, {"duration": 7.0, "texture": SubResource("idle_6")}, {"duration": 7.0, "texture": SubResource("idle_7")}], "loop": true, "name": &"idle", "speed": 60.0}, {"frames": [{"duration": 4.0, "texture": SubResource("run_0")}, {"duration": 4.0, "texture": SubResource("run_1")}, {"duration": 4.0, "texture": SubResource("run_2")}, {"duration": 4.0, "texture": SubResource("run_3")}, {"duration": 4.0, "texture": SubResource("run_4")}, {"duration": 4.0, "texture": SubResource("run_5")}, {"duration": 4.0, "texture": SubResource("run_6")}, {"duration": 4.0, "texture": SubResource("run_7")}], "loop": true, "name": &"run", "speed": 60.0}, {"frames": [{"duration": 3.0, "texture": SubResource("jump_0")}, {"duration": 6.0, "texture": SubResource("jump_1")}, {"duration": 2.0, "texture": SubResource("jump_2")}, {"duration": 4.0, "texture": SubResource("jump_3")}, {"duration": 4.0, "texture": SubResource("jump_4")}, {"duration": 6.0, "texture": SubResource("jump_5")}], "loop": false, "name": &"jump", "speed": 60.0}, {"frames": [{"duration": 4.0, "texture": SubResource("fall_0")}, {"duration": 4.0, "texture": SubResource("fall_1")}, {"duration": 4.0, "texture": SubResource("fall_2")}, {"duration": 4.0, "texture": SubResource("fall_3")}], "loop": true, "name": &"fall", "speed": 60.0}, {"frames": [{"duration": 3.0, "texture": SubResource("roll_0")}, {"duration": 2.0, "texture": SubResource("roll_1")}, {"duration": 3.0, "texture": SubResource("roll_2")}, {"duration": 3.0, "texture": SubResource("roll_3")}, {"duration": 3.0, "texture": SubResource("roll_4")}, {"duration": 3.0, "texture": SubResource("roll_5")}, {"duration": 4.0, "texture": SubResource("roll_6")}, {"duration": 4.0, "texture": SubResource("roll_7")}], "loop": false, "name": &"roll", "speed": 60.0}, {"frames": [{"duration": 3.0, "texture": SubResource("combo_0")}, {"duration": 7.0, "texture": SubResource("combo_1")}, {"duration": 2.0, "texture": SubResource("combo_2")}, {"duration": 3.0, "texture": SubResource("combo_3")}, {"duration": 4.0, "texture": SubResource("combo_4")}, {"duration": 3.0, "texture": SubResource("combo_5")}, {"duration": 2.0, "texture": SubResource("combo_6")}, {"duration": 3.0, "texture": SubResource("combo_7")}, {"duration": 4.0, "texture": SubResource("combo_8")}, {"duration": 6.0, "texture": SubResource("combo_9")}, {"duration": 2.0, "texture": SubResource("combo_10")}, {"duration": 2.0, "texture": SubResource("combo_11")}, {"duration": 2.0, "texture": SubResource("combo_12")}, {"duration": 3.0, "texture": SubResource("combo_13")}, {"duration": 5.0, "texture": SubResource("combo_14")}, {"duration": 5.0, "texture": SubResource("combo_15")}, {"duration": 5.0, "texture": SubResource("combo_16")}, {"duration": 5.0, "texture": SubResource("combo_17")}], "loop": false, "name": &"combo", "speed": 60.0}, {"frames": [{"duration": 4.0, "texture": SubResource("plunge_0")}, {"duration": 7.0, "texture": SubResource("plunge_1")}, {"duration": 3.0, "texture": SubResource("plunge_2")}, {"duration": 2.0, "texture": SubResource("plunge_3")}, {"duration": 3.0, "texture": SubResource("plunge_4")}, {"duration": 5.0, "texture": SubResource("plunge_5")}, {"duration": 6.0, "texture": SubResource("plunge_6")}, {"duration": 6.0, "texture": SubResource("plunge_7")}], "loop": false, "name": &"plunge", "speed": 60.0}, {"frames": [{"duration": 4.0, "texture": SubResource("parry_0")}, {"duration": 4.0, "texture": SubResource("parry_1")}, {"duration": 4.0, "texture": SubResource("parry_2")}, {"duration": 5.0, "texture": SubResource("parry_3")}, {"duration": 6.0, "texture": SubResource("parry_4")}, {"duration": 4.0, "texture": SubResource("parry_5")}, {"duration": 4.0, "texture": SubResource("parry_6")}], "loop": false, "name": &"parry", "speed": 60.0}, {"frames": [{"duration": 4.0, "texture": SubResource("hurt_0")}, {"duration": 6.0, "texture": SubResource("hurt_1")}, {"duration": 6.0, "texture": SubResource("hurt_2")}, {"duration": 5.0, "texture": SubResource("hurt_3")}], "loop": false, "name": &"hurt", "speed": 60.0}]
+metadata/density = 2
+metadata/foot = Vector2(-109, -146)
