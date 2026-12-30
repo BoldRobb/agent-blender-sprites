@@ -1,0 +1,119 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/bellfish/bellfish_drift.png" id="drift"]
+[ext_resource type="Texture2D" path="res://sprites/bellfish/bellfish_lash.png" id="lash"]
+
+[sub_resource type="AtlasTexture" id="drift_0"]
+atlas = ExtResource("drift")
+region = Rect2(0, 0, 55, 82)
+margin = Rect2(69, 67, 137, 110)
+
+[sub_resource type="AtlasTexture" id="drift_1"]
+atlas = ExtResource("drift")
+region = Rect2(56, 0, 51, 83)
+margin = Rect2(71, 63, 141, 109)
+
+[sub_resource type="AtlasTexture" id="drift_2"]
+atlas = ExtResource("drift")
+region = Rect2(108, 0, 47, 85)
+margin = Rect2(73, 58, 145, 107)
+
+[sub_resource type="AtlasTexture" id="drift_3"]
+atlas = ExtResource("drift")
+region = Rect2(156, 0, 47, 88)
+margin = Rect2(73, 56, 145, 104)
+
+[sub_resource type="AtlasTexture" id="drift_4"]
+atlas = ExtResource("drift")
+region = Rect2(204, 0, 51, 94)
+margin = Rect2(71, 56, 141, 98)
+
+[sub_resource type="AtlasTexture" id="drift_5"]
+atlas = ExtResource("drift")
+region = Rect2(256, 0, 55, 95)
+margin = Rect2(69, 59, 137, 97)
+
+[sub_resource type="AtlasTexture" id="drift_6"]
+atlas = ExtResource("drift")
+region = Rect2(312, 0, 55, 91)
+margin = Rect2(69, 62, 137, 101)
+
+[sub_resource type="AtlasTexture" id="drift_7"]
+atlas = ExtResource("drift")
+region = Rect2(368, 0, 55, 84)
+margin = Rect2(69, 66, 137, 108)
+
+[sub_resource type="AtlasTexture" id="drift_8"]
+atlas = ExtResource("drift")
+region = Rect2(424, 0, 55, 81)
+margin = Rect2(69, 69, 137, 111)
+
+[sub_resource type="AtlasTexture" id="drift_9"]
+atlas = ExtResource("drift")
+region = Rect2(480, 0, 55, 81)
+margin = Rect2(69, 69, 137, 111)
+
+[sub_resource type="AtlasTexture" id="lash_0"]
+atlas = ExtResource("lash")
+region = Rect2(0, 0, 54, 80)
+margin = Rect2(67, 64, 138, 112)
+
+[sub_resource type="AtlasTexture" id="lash_1"]
+atlas = ExtResource("lash")
+region = Rect2(55, 0, 56, 82)
+margin = Rect2(62, 61, 136, 110)
+
+[sub_resource type="AtlasTexture" id="lash_2"]
+atlas = ExtResource("lash")
+region = Rect2(112, 0, 61, 78)
+margin = Rect2(52, 59, 131, 114)
+
+[sub_resource type="AtlasTexture" id="lash_3"]
+atlas = ExtResource("lash")
+region = Rect2(174, 0, 64, 74)
+margin = Rect2(47, 59, 128, 118)
+
+[sub_resource type="AtlasTexture" id="lash_4"]
+atlas = ExtResource("lash")
+region = Rect2(239, 0, 55, 90)
+margin = Rect2(72, 60, 137, 102)
+
+[sub_resource type="AtlasTexture" id="lash_5"]
+atlas = ExtResource("lash")
+region = Rect2(295, 0, 66, 74)
+margin = Rect2(76, 63, 126, 118)
+
+[sub_resource type="AtlasTexture" id="lash_6"]
+atlas = ExtResource("lash")
+region = Rect2(362, 0, 73, 73)
+margin = Rect2(80, 65, 119, 119)
+
+[sub_resource type="AtlasTexture" id="lash_7"]
+atlas = ExtResource("lash")
+region = Rect2(436, 0, 76, 73)
+margin = Rect2(82, 67, 116, 119)
+
+[sub_resource type="AtlasTexture" id="lash_8"]
+atlas = ExtResource("lash")
+region = Rect2(513, 0, 70, 84)
+margin = Rect2(80, 67, 122, 108)
+
+[sub_resource type="AtlasTexture" id="lash_9"]
+atlas = ExtResource("lash")
+region = Rect2(584, 0, 62, 96)
+margin = Rect2(78, 66, 130, 96)
+
+[sub_resource type="AtlasTexture" id="lash_10"]
+atlas = ExtResource("lash")
+region = Rect2(647, 0, 53, 96)
+margin = Rect2(76, 65, 139, 96)
+
+[sub_resource type="AtlasTexture" id="lash_11"]
+atlas = ExtResource("lash")
+region = Rect2(701, 0, 52, 96)
+margin = Rect2(74, 63, 140, 96)
+
+[resource]
+animations = [{"frames": [{"duration": 7.0, "texture": SubResource("drift_0")}, {"duration": 7.0, "texture": SubResource("drift_1")}, {"duration": 7.0, "texture": SubResource("drift_2")}, {"duration": 7.0, "texture": SubResource("drift_3")}, {"duration": 7.0, "texture": SubResource("drift_4")}, {"duration": 7.0, "texture": SubResource("drift_5")}, {"duration": 7.0, "texture": SubResource("drift_6")}, {"duration": 7.0, "texture": SubResource("drift_7")}, {"duration": 7.0, "texture": SubResource("drift_8")}, {"duration": 7.0, "texture": SubResource("drift_9")}], "loop": true, "name": &"drift", "speed": 60.0}, {"frames": [{"duration": 5.0, "texture": SubResource("lash_0")}, {"duration": 6.0, "texture": SubResource("lash_1")}, {"duration": 5.0, "texture": SubResource("lash_2")}, {"duration": 9.0, "texture": SubResource("lash_3")}, {"duration": 2.0, "texture": SubResource("lash_4")}, {"duration": 3.0, "texture": SubResource("lash_5")}, {"duration": 3.0, "texture": SubResource("lash_6")}, {"duration": 5.0, "texture": SubResource("lash_7")}, {"duration": 5.0, "texture": SubResource("lash_8")}, {"duration": 6.0, "texture": SubResource("lash_9")}, {"duration": 6.0, "texture": SubResource("lash_10")}, {"duration": 6.0, "texture": SubResource("lash_11")}], "loop": false, "name": &"lash", "speed": 60.0}]
+metadata/density = 2
+metadata/foot = Vector2(-48, -90)

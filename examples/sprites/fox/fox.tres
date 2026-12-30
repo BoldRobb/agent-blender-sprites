@@ -1,0 +1,140 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/fox/fox_idle.png" id="idle"]
+[ext_resource type="Texture2D" path="res://sprites/fox/fox_run.png" id="run"]
+[ext_resource type="Texture2D" path="res://sprites/fox/fox_pounce.png" id="pounce"]
+
+[sub_resource type="AtlasTexture" id="idle_0"]
+atlas = ExtResource("idle")
+region = Rect2(0, 0, 83, 59)
+margin = Rect2(75, 57, 157, 69)
+
+[sub_resource type="AtlasTexture" id="idle_1"]
+atlas = ExtResource("idle")
+region = Rect2(84, 0, 83, 58)
+margin = Rect2(75, 58, 157, 70)
+
+[sub_resource type="AtlasTexture" id="idle_2"]
+atlas = ExtResource("idle")
+region = Rect2(168, 0, 83, 58)
+margin = Rect2(75, 58, 157, 70)
+
+[sub_resource type="AtlasTexture" id="idle_3"]
+atlas = ExtResource("idle")
+region = Rect2(252, 0, 83, 57)
+margin = Rect2(75, 59, 157, 71)
+
+[sub_resource type="AtlasTexture" id="idle_4"]
+atlas = ExtResource("idle")
+region = Rect2(336, 0, 83, 58)
+margin = Rect2(75, 58, 157, 70)
+
+[sub_resource type="AtlasTexture" id="idle_5"]
+atlas = ExtResource("idle")
+region = Rect2(420, 0, 83, 59)
+margin = Rect2(75, 57, 157, 69)
+
+[sub_resource type="AtlasTexture" id="run_0"]
+atlas = ExtResource("run")
+region = Rect2(0, 0, 84, 58)
+margin = Rect2(75, 57, 156, 70)
+
+[sub_resource type="AtlasTexture" id="run_1"]
+atlas = ExtResource("run")
+region = Rect2(85, 0, 85, 57)
+margin = Rect2(74, 58, 155, 71)
+
+[sub_resource type="AtlasTexture" id="run_2"]
+atlas = ExtResource("run")
+region = Rect2(171, 0, 84, 56)
+margin = Rect2(75, 61, 156, 72)
+
+[sub_resource type="AtlasTexture" id="run_3"]
+atlas = ExtResource("run")
+region = Rect2(256, 0, 83, 56)
+margin = Rect2(76, 60, 157, 72)
+
+[sub_resource type="AtlasTexture" id="run_4"]
+atlas = ExtResource("run")
+region = Rect2(340, 0, 84, 55)
+margin = Rect2(75, 57, 156, 73)
+
+[sub_resource type="AtlasTexture" id="run_5"]
+atlas = ExtResource("run")
+region = Rect2(425, 0, 84, 57)
+margin = Rect2(74, 59, 156, 71)
+
+[sub_resource type="AtlasTexture" id="run_6"]
+atlas = ExtResource("run")
+region = Rect2(510, 0, 82, 55)
+margin = Rect2(76, 62, 158, 73)
+
+[sub_resource type="AtlasTexture" id="run_7"]
+atlas = ExtResource("run")
+region = Rect2(593, 0, 84, 57)
+margin = Rect2(75, 60, 156, 71)
+
+[sub_resource type="AtlasTexture" id="pounce_0"]
+atlas = ExtResource("pounce")
+region = Rect2(0, 0, 85, 51)
+margin = Rect2(73, 66, 155, 77)
+
+[sub_resource type="AtlasTexture" id="pounce_1"]
+atlas = ExtResource("pounce")
+region = Rect2(86, 0, 86, 42)
+margin = Rect2(72, 74, 154, 86)
+
+[sub_resource type="AtlasTexture" id="pounce_2"]
+atlas = ExtResource("pounce")
+region = Rect2(173, 0, 85, 37)
+margin = Rect2(71, 81, 155, 91)
+
+[sub_resource type="AtlasTexture" id="pounce_3"]
+atlas = ExtResource("pounce")
+region = Rect2(259, 0, 86, 37)
+margin = Rect2(70, 84, 154, 91)
+
+[sub_resource type="AtlasTexture" id="pounce_4"]
+atlas = ExtResource("pounce")
+region = Rect2(346, 0, 81, 63)
+margin = Rect2(81, 55, 159, 65)
+
+[sub_resource type="AtlasTexture" id="pounce_5"]
+atlas = ExtResource("pounce")
+region = Rect2(428, 0, 78, 69)
+margin = Rect2(86, 45, 162, 59)
+
+[sub_resource type="AtlasTexture" id="pounce_6"]
+atlas = ExtResource("pounce")
+region = Rect2(507, 0, 82, 61)
+margin = Rect2(94, 50, 158, 67)
+
+[sub_resource type="AtlasTexture" id="pounce_7"]
+atlas = ExtResource("pounce")
+region = Rect2(590, 0, 85, 51)
+margin = Rect2(100, 55, 155, 77)
+
+[sub_resource type="AtlasTexture" id="pounce_8"]
+atlas = ExtResource("pounce")
+region = Rect2(676, 0, 85, 47)
+margin = Rect2(103, 64, 155, 81)
+
+[sub_resource type="AtlasTexture" id="pounce_9"]
+atlas = ExtResource("pounce")
+region = Rect2(762, 0, 85, 43)
+margin = Rect2(105, 73, 155, 85)
+
+[sub_resource type="AtlasTexture" id="pounce_10"]
+atlas = ExtResource("pounce")
+region = Rect2(848, 0, 84, 47)
+margin = Rect2(106, 70, 156, 81)
+
+[sub_resource type="AtlasTexture" id="pounce_11"]
+atlas = ExtResource("pounce")
+region = Rect2(933, 0, 85, 50)
+margin = Rect2(106, 66, 155, 78)
+
+[resource]
+animations = [{"frames": [{"duration": 10.0, "texture": SubResource("idle_0")}, {"duration": 9.0, "texture": SubResource("idle_1")}, {"duration": 10.0, "texture": SubResource("idle_2")}, {"duration": 14.0, "texture": SubResource("idle_3")}, {"duration": 9.0, "texture": SubResource("idle_4")}, {"duration": 9.0, "texture": SubResource("idle_5")}], "loop": true, "name": &"idle", "speed": 60.0}, {"frames": [{"duration": 4.0, "texture": SubResource("run_0")}, {"duration": 4.0, "texture": SubResource("run_1")}, {"duration": 4.0, "texture": SubResource("run_2")}, {"duration": 4.0, "texture": SubResource("run_3")}, {"duration": 4.0, "texture": SubResource("run_4")}, {"duration": 4.0, "texture": SubResource("run_5")}, {"duration": 4.0, "texture": SubResource("run_6")}, {"duration": 4.0, "texture": SubResource("run_7")}], "loop": true, "name": &"run", "speed": 60.0}, {"frames": [{"duration": 4.0, "texture": SubResource("pounce_0")}, {"duration": 5.0, "texture": SubResource("pounce_1")}, {"duration": 4.0, "texture": SubResource("pounce_2")}, {"duration": 9.0, "texture": SubResource("pounce_3")}, {"duration": 2.0, "texture": SubResource("pounce_4")}, {"duration": 3.0, "texture": SubResource("pounce_5")}, {"duration": 3.0, "texture": SubResource("pounce_6")}, {"duration": 4.0, "texture": SubResource("pounce_7")}, {"duration": 4.0, "texture": SubResource("pounce_8")}, {"duration": 5.0, "texture": SubResource("pounce_9")}, {"duration": 5.0, "texture": SubResource("pounce_10")}, {"duration": 6.0, "texture": SubResource("pounce_11")}], "loop": false, "name": &"pounce", "speed": 60.0}]
+metadata/density = 2
+metadata/foot = Vector2(-62, -58)
