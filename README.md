@@ -2,7 +2,7 @@
 <p align="center">Creatures written as code. Blender renders them, and animated pixel art comes out.</p>
 <p align="center"><a href="README.es.md">Español</a> · <a href="#try-it">Try it</a> · <a href="#how-it-works">How it works</a> · <a href="#what-came-out">What came out</a> · <a href="#what-went-wrong">What went wrong</a> · <a href="skills/scripted-sprites/SKILL.md">For your agent</a></p>
 
-<!-- film -->
+https://github.com/user-attachments/assets/742b9de8-fa2e-4a1c-accb-6f843d3f1148
 
 ![Thirteen creatures of our game in a row, all of them breathing or walking](media/cast.webp)
 

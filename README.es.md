@@ -2,7 +2,7 @@
 <p align="center">Criaturas escritas en código. Blender las renderiza y sale pixel art animado.</p>
 <p align="center"><a href="README.md">English</a> · <a href="#pruébalo">Pruébalo</a> · <a href="#cómo-funciona">Cómo funciona</a> · <a href="#lo-que-salió">Lo que salió</a> · <a href="#lo-que-salió-mal">Lo que salió mal</a> · <a href="skills/scripted-sprites/SKILL.md">Para tu agente</a></p>
 
-<!-- film -->
+https://github.com/user-attachments/assets/a120f600-9786-4591-9588-a498dca8b57d
 
 ![Trece criaturas de nuestro juego en fila, respirando o caminando](media/cast.webp)
 
