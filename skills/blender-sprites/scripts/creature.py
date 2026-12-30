@@ -17,7 +17,6 @@ OVERSAMPLE = 6
 TURN = -22
 LIGHT = Vector((0.35, -0.55, 0.85)).normalized()
 RIM = Vector((-0.75, 0.25, 0.75)).normalized()
-DEPTH = 80.0
 MAY_SINK = 0.5
 # How much a point moves sideways in the picture for each unit away from the camera.
 SKEW = math.tan(math.radians(-TURN))
@@ -55,6 +54,8 @@ class Creature:
         bpy.ops.wm.read_factory_settings(use_empty=True)
         self.name, self.canvas, self.ramps = name, canvas, ramps
         self.ground, self.center_x, self.density = ground, center_x, density
+        # How deep the room is in which it stands. A long body, turned to the camera, comes near it with one end.
+        self.room = max(80.0, canvas[0] * 0.9)
         self.pieces, self.groups, self.weights = [], [], {}
         self.materials, self.animations = {}, {}
         self.plane, self.depths, self.chains = {}, {}, {}
@@ -67,6 +68,8 @@ class Creature:
         # Material -> how much its hair breaks the border between two tones. The strands follow the axis of each piece.
         self.fur = {}
         self.wear = 0.22
+        # Material -> (kind, size of one mark in units, strength 0 to 1). Kinds: 'scales', 'hammered', 'cracks', 'scratches', 'grain'.
+        self.textures = {}
         self.ankle, self.sole = 2.2, (-1.6, 3.8)
         self.compact = True
 
@@ -196,13 +199,16 @@ class Creature:
 
     def _lift(self, bone, degrees, where, floor):
         """Find the turn nearest to the wanted one with which this branch stays above the ground."""
-        branch = self._pieces_of({bone.name, *(b.name for b in bone.children_recursive)})
+        branch = self._pieces_of({bone.name, *(b.name for b in bone.children_recursive)} - self._unseen())
         for off in range(0, 181, 2):
             for sign in (1, -1):
                 self._turn(bone, degrees + sign * off)
                 if self._lowest(branch) >= floor - MAY_SINK:
                     return
         raise ValueError(f"{self.name}, {where}: {bone.name} is below the ground whichever way it turns")
+
+    def _unseen(self):
+        return {b.name for n in self.hidden for b in (self.rig.pose.bones[n], *self.rig.pose.bones[n].children_recursive)}
 
     def _pieces_of(self, bones):
         return [p for p in self.pieces if p.vertex_groups[0].name in bones]
@@ -211,7 +217,7 @@ class Creature:
         if pieces is None:
             bones = self.rig.pose.bones
             free = {b.name for n in self.loose for b in (bones[n], *bones[n].children_recursive)}
-            free |= {b for c in self.chains.values() for b in c["bones"]}
+            free |= {b for c in self.chains.values() for b in c["bones"]} | self._unseen()
             pieces = self._pieces_of({b.name for b in bones} - free)
         graph = bpy.context.evaluated_depsgraph_get()
         graph.update()
@@ -305,8 +311,9 @@ class Creature:
         for face in mesh.polygons:
             face.use_smooth = smooth
         mesh.materials.append(self._material(material))
-        for data in mesh.attributes.new("group", "FLOAT", "FACE").data:
-            data.value = (self.groups.index(group) + 1) / 255
+        number = self.groups.index(group) + 1
+        for attribute, value in (("group", number % 256), ("group_high", number // 256)):
+            mesh.attributes.new(attribute, "FLOAT", "FACE").data.foreach_set("value", [value / 255] * len(mesh.polygons))
         start, along = axis or ((0, 0, 0), (1, 0, 0))
         comb = Vector(along).to_track_quat("X", "Z").inverted()
         strand = mesh.attributes.new("strand", "FLOAT_VECTOR", "POINT")
@@ -517,6 +524,38 @@ class Creature:
             light, cuts = math_node("ADD", light, math_node("MULTIPLY", noise("strand", (0.22, 0.85, 0.85), 1.0, 0.0), 2 * self.fur[name])), FUR_CUTS[len(tones)]
         elif self.wear and len(tones) > 4 and name not in self.glowing:
             light = math_node("ADD", light, math_node("MULTIPLY", noise("rest", (1, 1, 1), 0.42, 1.5), 2 * self.wear))
+        if name in self.textures:
+            kind, size, strength = self.textures[name]
+
+            def cells(feature, uneven):
+                source = nodes.new("ShaderNodeAttribute")
+                source.attribute_name = "rest"
+                texture = nodes.new("ShaderNodeTexVoronoi")
+                texture.feature = feature
+                texture.inputs["Scale"].default_value, texture.inputs["Randomness"].default_value = 1 / size, uneven
+                links.new(source.outputs["Vector"], texture.inputs["Vector"])
+                return source.outputs["Vector"], texture
+
+            if kind in ("scales", "hammered"):
+                # Each cell is a small bump: light on its upper side, dark where the next one lies over it.
+                place, texture = cells("F1", 0.55 if kind == "scales" else 1.0)
+                off = nodes.new("ShaderNodeVectorMath")
+                off.operation = "SUBTRACT"
+                links.new(place, off.inputs[0])
+                links.new(texture.outputs["Position"], off.inputs[1])
+                up = nodes.new("ShaderNodeVectorMath")
+                up.operation = "DOT_PRODUCT"
+                up.inputs[1].default_value = (0.45 / size, 0.0, 1.5 / size)
+                links.new(off.outputs[0], up.inputs[0])
+                mark = up.outputs["Value"]
+            elif kind == "cracks":
+                _, texture = cells("DISTANCE_TO_EDGE", 1.0)
+                mark = math_node("MULTIPLY", math_node("LESS_THAN", texture.outputs["Distance"], 0.045), -1.6)
+            elif kind == "scratches":
+                mark = math_node("MULTIPLY", math_node("GREATER_THAN", noise("strand", (0.10, 1.6, 1.6), 1.6 / size, 1.0), 0.17), 1.4)
+            else:
+                mark = math_node("MULTIPLY", noise("strand", (0.12, 1.0, 1.0), 1.4 / size, 1.0), 3.0)
+            light = math_node("ADD", light, math_node("MULTIPLY", mark, strength))
         ramp_node = nodes.new("ShaderNodeValToRGB")
         ramp = ramp_node.color_ramp
         ramp.interpolation = "CONSTANT"
@@ -534,7 +573,7 @@ class Creature:
         return material
 
     def _data_material(self):
-        """Red: the group of the piece. Green: how far away it is."""
+        """Red and blue: the group of the piece. Green: how far away it is."""
         material = bpy.data.materials.new("data")
         material.use_nodes = True
         nodes, links = material.node_tree.nodes, material.node_tree.links
@@ -543,12 +582,32 @@ class Creature:
         group.attribute_name = "group"
         far = nodes.new("ShaderNodeMath")
         far.operation = "DIVIDE"
-        far.inputs[1].default_value = DEPTH
+        far.inputs[1].default_value = self.room
         links.new(nodes.new("ShaderNodeCameraData").outputs["View Z Depth"], far.inputs[0])
         both = nodes.new("ShaderNodeCombineXYZ")
         links.new(group.outputs["Fac"], both.inputs[0])
         links.new(far.outputs[0], both.inputs[1])
+        high = nodes.new("ShaderNodeAttribute")
+        high.attribute_name = "group_high"
+        links.new(high.outputs["Fac"], both.inputs[2])
         self._emit(nodes, links, both.outputs[0])
+        return material
+
+    def _normal_material(self):
+        """Where each face looks, as games want it: red to the right, green up, blue to the camera."""
+        material = bpy.data.materials.new("normal")
+        material.use_nodes = True
+        nodes, links = material.node_tree.nodes, material.node_tree.links
+        nodes.clear()
+        apart, together = nodes.new("ShaderNodeSeparateXYZ"), nodes.new("ShaderNodeCombineXYZ")
+        links.new(nodes.new("ShaderNodeNewGeometry").outputs["Normal"], apart.inputs[0])
+        for i, (axis, sign) in enumerate(((0, 0.5), (2, 0.5), (1, -0.5))):
+            node = nodes.new("ShaderNodeMath")
+            node.operation = "MULTIPLY_ADD"
+            node.inputs[1].default_value, node.inputs[2].default_value = sign, 0.5
+            links.new(apart.outputs[axis], node.inputs[0])
+            links.new(node.outputs[0], together.inputs[i])
+        self._emit(nodes, links, together.outputs[0])
         return material
 
     @staticmethod
@@ -560,12 +619,12 @@ class Creature:
     # ---- render ----
 
     def render(self, folder, only=()):
-        """Two pictures of each drawing, six times too large: the colours, and which piece is where."""
+        """Three pictures of each drawing, six times too large: the colours, which piece is where, and where its faces look."""
         folder, scene, (wide, high) = os.path.abspath(folder), bpy.context.scene, self.canvas
         lens = bpy.data.cameras.new("Camera")
         lens.type, lens.ortho_scale = "ORTHO", max(wide, high)
         camera = bpy.data.objects.new("Camera", lens)
-        camera.location = (self.center_x, -DEPTH / 2, high / 2 - self.ground)
+        camera.location = (self.center_x, -self.room / 2, high / 2 - self.ground)
         camera.rotation_euler = (math.pi / 2, 0, 0)
         scene.collection.objects.link(camera)
         scene.camera = camera
@@ -576,13 +635,15 @@ class Creature:
         scene.cycles.pixel_filter_type, scene.cycles.filter_width = "BLACKMAN_HARRIS", 0.01
         scene.render.film_transparent, scene.render.dither_intensity = True, 0.0
         scene.render.use_persistent_data = True
+        # Pictures above 2048 pixels would go through a file in the temporary folder, which fails when several Blenders share it.
+        scene.cycles.use_auto_tile = False
         scene.render.resolution_x, scene.render.resolution_y = (side * self.density * OVERSAMPLE for side in self.canvas)
         scene.render.image_settings.file_format, scene.render.image_settings.color_mode = "PNG", "RGBA"
 
         os.makedirs(folder, exist_ok=True)
         chosen = {n: a for n, a in self.animations.items() if not only or n in only}
         layer = scene.view_layers[0]
-        for kind, view, material in (("colour", "Standard", None), ("data", "Raw", self._data_material())):
+        for kind, view, material in (("colour", "Standard", None), ("data", "Raw", self._data_material()), ("normal", "Raw", self._normal_material())):
             scene.view_settings.view_transform, layer.material_override = view, material
             for name, a in chosen.items():
                 for i in range(len(a["poses"])):
@@ -595,7 +656,8 @@ class Creature:
                 name=self.name, canvas=[side * self.density for side in self.canvas], density=self.density,
                 # From the feet to the upper left corner of a drawing, in units of the game.
                 foot=[self.center_x - wide / 2, self.ground - high],
-                oversample=OVERSAMPLE, depth=DEPTH, compact=self.compact, ramps=self.ramps, groups=self.groups, weights=self.weights,
+                oversample=OVERSAMPLE, depth=self.room, compact=self.compact, ramps=self.ramps, groups=self.groups, weights=self.weights,
+                glowing=sorted({tone for name in self.glowing for tone in self.ramps[name]}),
                 animations={n: dict(frames=len(a["poses"]), ticks=a["ticks"], loop=a["loop"]) for n, a in chosen.items()},
             ), f, indent=1)
 

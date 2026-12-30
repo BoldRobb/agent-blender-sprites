@@ -3,7 +3,8 @@
 python pixels.py <folder of the render> <folder for the sprites> [--godot res://art]
 
 Each pixel belongs to the piece that covers most of it and takes that piece's most frequent tone. Colours are never mixed, so none is
-outside the palette. Writes a sheet for each animation, `<name>.json` for any engine, and with --godot a SpriteFrames resource.
+outside the palette. Writes for each animation a sheet and its normal map (`_n.png`, same places, for the lights of the game), `<name>.json`
+for any engine, and with --godot a SpriteFrames resource.
 """
 import argparse
 import json
@@ -43,34 +44,47 @@ def tones_of(colour, colours):
     return np.abs(rgb[:, None] - colours[None]).sum(-1).argmin(-1)[back].reshape(packed.shape)
 
 
-def reduce(colour_file, data_file, card, colours):
-    """For each pixel: the piece that won it, its tone, and how far away it is."""
+def reduce(colour_file, data_file, normal_file, card, colours):
+    """For each pixel: the piece that won it, its tone, how far away it is, and where it looks."""
     n, (w, h) = card["oversample"], card["canvas"]
     colour = np.asarray(Image.open(colour_file).convert("RGBA"))
     row, column = np.nonzero(colour[..., 3] > 127)
     tone = tones_of(colour[row, column, :3].astype(np.int32), colours)
     data = np.asarray(Image.open(data_file).convert("RGBA"))[row, column]
-    group, deep = data[:, 0].astype(np.int32) - 1, data[:, 1]
+    group, deep = data[:, 0].astype(np.int32) + 256 * data[:, 2].astype(np.int32) - 1, data[:, 1]
+    looks = np.asarray(Image.open(normal_file).convert("RGB"))[row, column].astype(np.float32) / 127.5 - 1
     used, cell = np.unique((row // n) * w + column // n, return_inverse=True)
     cells = len(used)
 
-    def count(index, many):
-        return np.bincount(cell * many + index, minlength=cells * many).reshape(cells, many)
+    def most(index, weight):
+        """The value that is most often in each cell. Only the pairs that exist are counted: a table of all would take gigabytes."""
+        many = len(weight)
+        pairs, times = np.unique(cell.astype(np.int64) * many + index, return_counts=True)
+        where, value = np.divmod(pairs, many)
+        order = np.lexsort((-value, times * weight[value], where))
+        where, value = where[order], value[order]
+        last = np.append(where[1:] != where[:-1], True)
+        out = np.zeros(cells, np.int64)
+        out[where[last]] = value[last]
+        return out
 
     weight = np.array([card["weights"][g] for g in card["groups"]])
     full = np.bincount(cell, minlength=cells) >= COVERED * n * n
-    winner = np.where(full, (count(group, len(weight)) * weight).argmax(-1), -1)
+    winner = np.where(full, most(group, weight), -1)
     own = group == winner[cell]
-    cell, tone, deep = cell[own], tone[own], deep[own]
-    tones = count(tone, len(colours)).argmax(-1)
+    cell, tone, deep, looks = cell[own], tone[own], deep[own], looks[own]
+    tones = most(tone, np.ones(len(colours)))
     far = np.bincount(cell, deep, cells) / np.maximum(np.bincount(cell, minlength=cells), 1) / 255 * card["depth"]
 
-    def picture(values, empty):
-        flat = np.full(w * h, empty, values.dtype)
-        flat[used] = values
-        return flat.reshape(h, w)
+    normal = np.stack([np.bincount(cell, looks[:, i], cells) for i in range(3)], -1)
+    normal /= np.maximum(np.linalg.norm(normal, axis=-1, keepdims=True), 1e-6)
 
-    return picture(winner, -1), picture(np.where(full, tones, -1), -1), picture(far, 0.0)
+    def picture(values, empty):
+        flat = np.full((w * h, *values.shape[1:]), empty, values.dtype)
+        flat[used] = values
+        return flat.reshape(h, w, *values.shape[1:])
+
+    return picture(winner, -1), picture(np.where(full, tones, -1), -1), picture(far, 0.0), picture(normal, 0.0)
 
 
 def separate(winner, tones, far, card, darker):
@@ -96,17 +110,19 @@ def clean(winner, tones, card):
     return out
 
 
-def strip(frames, compact):
-    """One sheet, and for each drawing its region there and the place of that region in the whole canvas."""
+def strip(frames, normals, compact):
+    """One sheet, its normal map, and for each drawing its region there and the place of that region in the whole canvas."""
     h, w = frames[0].shape[:2]
     boxes = [(Image.fromarray(f).getbbox() or (0, 0, 1, 1)) if compact else (0, 0, w, h) for f in frames]
     sheet = np.zeros((max(b[3] - b[1] for b in boxes), sum(b[2] - b[0] + 1 for b in boxes), 4), np.uint8)
+    looks = np.zeros_like(sheet)
     places, x = [], 0
-    for frame, (x0, y0, x1, y1) in zip(frames, boxes):
+    for frame, normal, (x0, y0, x1, y1) in zip(frames, normals, boxes):
         sheet[:y1 - y0, x:x + x1 - x0] = frame[y0:y1, x0:x1]
+        looks[:y1 - y0, x:x + x1 - x0] = normal[y0:y1, x0:x1]
         places.append(dict(region=[x, 0, x1 - x0, y1 - y0], offset=[x0, y0]))
         x += x1 - x0 + 1
-    return sheet, places
+    return sheet, looks, places
 
 
 def godot(info, out, where):
@@ -136,17 +152,22 @@ def main():
     colours, darker = palette(card["ramps"])
     w, h = card["canvas"]
     a.out.mkdir(parents=True, exist_ok=True)
-    info = dict(name=card["name"], canvas=card["canvas"], density=card["density"], foot=card["foot"], ticksPerSecond=60, animations={})
+    info = dict(name=card["name"], canvas=card["canvas"], density=card["density"], foot=card["foot"], ticksPerSecond=60, glowing=card["glowing"], animations={})
     for name, clip in card["animations"].items():
         frames = np.zeros((clip["frames"], h, w, 4), np.uint8)
+        normals = np.zeros_like(frames)
         for i, frame in enumerate(frames):
-            winner, tones, far = reduce(a.render / f"{name}_{i}_colour.png", a.render / f"{name}_{i}_data.png", card, colours)
+            winner, tones, far, normal = reduce(*(a.render / f"{name}_{i}_{kind}.png" for kind in ("colour", "data", "normal")), card, colours)
             tones = clean(winner, separate(winner, tones, far, card, darker), card)
             frame[tones >= 0, :3] = colours[tones[tones >= 0]]
             frame[tones >= 0, 3] = 255
-        sheet, places = strip(frames, card["compact"])
+            normals[i, ..., :3] = np.round(normal * 127.5 + 127.5)
+            normals[i][tones < 0] = 0
+            normals[i, ..., 3] = frame[..., 3]
+        sheet, looks, places = strip(frames, normals, card["compact"])
         Image.fromarray(sheet).save(a.out / f"{card['name']}_{name}.png")
-        info["animations"][name] = dict(sheet=f"{card['name']}_{name}.png", loop=clip["loop"], frames=[dict(ticks=t, **f) for t, f in zip(clip["ticks"], places)])
+        Image.fromarray(looks).save(a.out / f"{card['name']}_{name}_n.png")
+        info["animations"][name] = dict(sheet=f"{card['name']}_{name}.png", normals=f"{card['name']}_{name}_n.png", loop=clip["loop"], frames=[dict(ticks=t, **f) for t, f in zip(clip["ticks"], places)])
         print(card["name"], name, clip["frames"], "drawings")
     (a.out / f"{card['name']}.json").write_text(json.dumps(info, indent=1), encoding="utf-8")
     if a.godot:

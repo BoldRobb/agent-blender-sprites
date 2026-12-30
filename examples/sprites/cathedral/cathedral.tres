@@ -1,0 +1,62 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/cathedral/cathedral_far.png" id="far"]
+[ext_resource type="Texture2D" path="res://sprites/cathedral/cathedral_mid.png" id="mid"]
+[ext_resource type="Texture2D" path="res://sprites/cathedral/cathedral_near.png" id="near"]
+[ext_resource type="Texture2D" path="res://sprites/cathedral/cathedral_front.png" id="front"]
+[ext_resource type="Texture2D" path="res://sprites/cathedral/cathedral_fire.png" id="fire"]
+
+[sub_resource type="AtlasTexture" id="far_0"]
+atlas = ExtResource("far")
+region = Rect2(0, 0, 1280, 496)
+margin = Rect2(0, 10, 0, 44)
+
+[sub_resource type="AtlasTexture" id="mid_0"]
+atlas = ExtResource("mid")
+region = Rect2(0, 0, 1280, 506)
+margin = Rect2(0, 0, 0, 34)
+
+[sub_resource type="AtlasTexture" id="near_0"]
+atlas = ExtResource("near")
+region = Rect2(0, 0, 1280, 540)
+margin = Rect2(0, 0, 0, 0)
+
+[sub_resource type="AtlasTexture" id="front_0"]
+atlas = ExtResource("front")
+region = Rect2(0, 0, 1280, 540)
+margin = Rect2(0, 0, 0, 0)
+
+[sub_resource type="AtlasTexture" id="fire_0"]
+atlas = ExtResource("fire")
+region = Rect2(0, 0, 1191, 374)
+margin = Rect2(46, 98, 89, 166)
+
+[sub_resource type="AtlasTexture" id="fire_1"]
+atlas = ExtResource("fire")
+region = Rect2(1192, 0, 1191, 374)
+margin = Rect2(46, 98, 89, 166)
+
+[sub_resource type="AtlasTexture" id="fire_2"]
+atlas = ExtResource("fire")
+region = Rect2(2384, 0, 1192, 372)
+margin = Rect2(45, 100, 88, 168)
+
+[sub_resource type="AtlasTexture" id="fire_3"]
+atlas = ExtResource("fire")
+region = Rect2(3577, 0, 1192, 376)
+margin = Rect2(45, 96, 88, 164)
+
+[sub_resource type="AtlasTexture" id="fire_4"]
+atlas = ExtResource("fire")
+region = Rect2(4770, 0, 1192, 374)
+margin = Rect2(45, 98, 88, 166)
+
+[sub_resource type="AtlasTexture" id="fire_5"]
+atlas = ExtResource("fire")
+region = Rect2(5963, 0, 1192, 375)
+margin = Rect2(45, 97, 88, 165)
+
+[resource]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("far_0")}], "loop": false, "name": &"far", "speed": 60.0}, {"frames": [{"duration": 1.0, "texture": SubResource("mid_0")}], "loop": false, "name": &"mid", "speed": 60.0}, {"frames": [{"duration": 1.0, "texture": SubResource("near_0")}], "loop": false, "name": &"near", "speed": 60.0}, {"frames": [{"duration": 1.0, "texture": SubResource("front_0")}], "loop": false, "name": &"front", "speed": 60.0}, {"frames": [{"duration": 6.0, "texture": SubResource("fire_0")}, {"duration": 6.0, "texture": SubResource("fire_1")}, {"duration": 6.0, "texture": SubResource("fire_2")}, {"duration": 6.0, "texture": SubResource("fire_3")}, {"duration": 6.0, "texture": SubResource("fire_4")}, {"duration": 6.0, "texture": SubResource("fire_5")}], "loop": true, "name": &"fire", "speed": 60.0}]
+metadata/density = 2
+metadata/foot = Vector2(-320, -239)

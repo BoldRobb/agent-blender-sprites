@@ -1,0 +1,704 @@
+{
+ "name": "horseman",
+ "canvas": [
+  800,
+  596
+ ],
+ "density": 2,
+ "foot": [
+  -180.0,
+  -274
+ ],
+ "ticksPerSecond": 60,
+ "glowing": [
+  "#2348b8",
+  "#2c69d6",
+  "#3b4f86",
+  "#3f94ee",
+  "#4cb6f6",
+  "#5673b0",
+  "#6cc6fa",
+  "#74d6fd",
+  "#86a8d8",
+  "#a5efff",
+  "#bfdcf4",
+  "#d6fdff",
+  "#dcfbff",
+  "#f4ffff",
+  "#ffffff"
+ ],
+ "animations": {
+  "idle": {
+   "sheet": "horseman_idle.png",
+   "normals": "horseman_idle_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 9,
+     "region": [
+      0,
+      0,
+      354,
+      419
+     ],
+     "offset": [
+      162,
+      133
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      355,
+      0,
+      352,
+      418
+     ],
+     "offset": [
+      159,
+      134
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      708,
+      0,
+      368,
+      418
+     ],
+     "offset": [
+      142,
+      133
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1077,
+      0,
+      383,
+      417
+     ],
+     "offset": [
+      132,
+      134
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      1461,
+      0,
+      353,
+      418
+     ],
+     "offset": [
+      164,
+      134
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1815,
+      0,
+      361,
+      417
+     ],
+     "offset": [
+      165,
+      134
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      2177,
+      0,
+      379,
+      418
+     ],
+     "offset": [
+      150,
+      133
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      2557,
+      0,
+      378,
+      418
+     ],
+     "offset": [
+      140,
+      134
+     ]
+    }
+   ]
+  },
+  "gallop": {
+   "sheet": "horseman_gallop.png",
+   "normals": "horseman_gallop_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 5,
+     "region": [
+      0,
+      0,
+      380,
+      407
+     ],
+     "offset": [
+      145,
+      144
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      381,
+      0,
+      385,
+      402
+     ],
+     "offset": [
+      144,
+      149
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      767,
+      0,
+      396,
+      395
+     ],
+     "offset": [
+      142,
+      156
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      1164,
+      0,
+      403,
+      393
+     ],
+     "offset": [
+      143,
+      158
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      1568,
+      0,
+      432,
+      395
+     ],
+     "offset": [
+      115,
+      156
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      2001,
+      0,
+      470,
+      393
+     ],
+     "offset": [
+      71,
+      156
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      2472,
+      0,
+      511,
+      401
+     ],
+     "offset": [
+      23,
+      148
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      2984,
+      0,
+      407,
+      406
+     ],
+     "offset": [
+      120,
+      143
+     ]
+    }
+   ]
+  },
+  "sweep": {
+   "sheet": "horseman_sweep.png",
+   "normals": "horseman_sweep_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 5,
+     "region": [
+      0,
+      0,
+      346,
+      444
+     ],
+     "offset": [
+      160,
+      107
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      347,
+      0,
+      341,
+      438
+     ],
+     "offset": [
+      156,
+      114
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      689,
+      0,
+      349,
+      405
+     ],
+     "offset": [
+      130,
+      147
+     ]
+    },
+    {
+     "ticks": 12,
+     "region": [
+      1039,
+      0,
+      378,
+      383
+     ],
+     "offset": [
+      91,
+      169
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      1418,
+      0,
+      394,
+      477
+     ],
+     "offset": [
+      115,
+      73
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      1813,
+      0,
+      448,
+      475
+     ],
+     "offset": [
+      167,
+      73
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      2262,
+      0,
+      485,
+      434
+     ],
+     "offset": [
+      163,
+      112
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      2748,
+      0,
+      512,
+      400
+     ],
+     "offset": [
+      148,
+      163
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      3261,
+      0,
+      490,
+      399
+     ],
+     "offset": [
+      176,
+      155
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      3752,
+      0,
+      498,
+      377
+     ],
+     "offset": [
+      175,
+      182
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      4251,
+      0,
+      579,
+      405
+     ],
+     "offset": [
+      152,
+      158
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      4831,
+      0,
+      405,
+      411
+     ],
+     "offset": [
+      151,
+      141
+     ]
+    }
+   ]
+  },
+  "rear": {
+   "sheet": "horseman_rear.png",
+   "normals": "horseman_rear_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 6,
+     "region": [
+      0,
+      0,
+      366,
+      406
+     ],
+     "offset": [
+      159,
+      145
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      367,
+      0,
+      377,
+      401
+     ],
+     "offset": [
+      152,
+      151
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      745,
+      0,
+      321,
+      438
+     ],
+     "offset": [
+      130,
+      113
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      1067,
+      0,
+      336,
+      465
+     ],
+     "offset": [
+      99,
+      87
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1404,
+      0,
+      383,
+      477
+     ],
+     "offset": [
+      97,
+      75
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1788,
+      0,
+      404,
+      486
+     ],
+     "offset": [
+      98,
+      65
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      2193,
+      0,
+      413,
+      484
+     ],
+     "offset": [
+      84,
+      67
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      2607,
+      0,
+      371,
+      423
+     ],
+     "offset": [
+      134,
+      126
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      2979,
+      0,
+      396,
+      428
+     ],
+     "offset": [
+      180,
+      151
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      3376,
+      0,
+      392,
+      420
+     ],
+     "offset": [
+      168,
+      143
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      3769,
+      0,
+      519,
+      412
+     ],
+     "offset": [
+      128,
+      154
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      4289,
+      0,
+      510,
+      427
+     ],
+     "offset": [
+      127,
+      146
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      4800,
+      0,
+      508,
+      442
+     ],
+     "offset": [
+      170,
+      138
+     ]
+    }
+   ]
+  },
+  "charge": {
+   "sheet": "horseman_charge.png",
+   "normals": "horseman_charge_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 4,
+     "region": [
+      0,
+      0,
+      632,
+      387
+     ],
+     "offset": [
+      30,
+      164
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      633,
+      0,
+      533,
+      384
+     ],
+     "offset": [
+      104,
+      168
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      1167,
+      0,
+      596,
+      379
+     ],
+     "offset": [
+      35,
+      173
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      1764,
+      0,
+      621,
+      380
+     ],
+     "offset": [
+      18,
+      171
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      2386,
+      0,
+      632,
+      391
+     ],
+     "offset": [
+      30,
+      160
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      3019,
+      0,
+      569,
+      378
+     ],
+     "offset": [
+      71,
+      171
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      3589,
+      0,
+      609,
+      383
+     ],
+     "offset": [
+      23,
+      166
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      4199,
+      0,
+      620,
+      387
+     ],
+     "offset": [
+      18,
+      162
+     ]
+    }
+   ]
+  }
+ }
+}

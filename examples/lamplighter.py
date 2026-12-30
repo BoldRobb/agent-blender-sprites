@@ -5,7 +5,7 @@ blender -b -P examples/lamplighter.py -- build/lamplighter
 import pathlib
 import sys
 
-sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "skills/scripted-sprites/scripts"))
+sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "skills/blender-sprites/scripts"))
 
 from creature import Creature, run  # noqa: E402
 from poses import SIDES, blow, humanoid, stance, walk  # noqa: E402

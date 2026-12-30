@@ -1,0 +1,313 @@
+{
+ "name": "foundry",
+ "canvas": [
+  1280,
+  540
+ ],
+ "density": 2,
+ "foot": [
+  -320.0,
+  -239
+ ],
+ "ticksPerSecond": 60,
+ "glowing": [
+  "#7c2c26",
+  "#a02c18",
+  "#a82a16",
+  "#a84028",
+  "#a8482a",
+  "#d0622a",
+  "#d87030",
+  "#dc5418",
+  "#e8641e",
+  "#f07a1e",
+  "#f09c48",
+  "#f4a448",
+  "#f68a26",
+  "#ffa234",
+  "#ffb03a",
+  "#ffc654",
+  "#ffd080",
+  "#ffd866",
+  "#ffd878",
+  "#fff4c8"
+ ],
+ "animations": {
+  "far": {
+   "sheet": "foundry_far.png",
+   "normals": "foundry_far_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      506
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "mid": {
+   "sheet": "foundry_mid.png",
+   "normals": "foundry_mid_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      506
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "near": {
+   "sheet": "foundry_near.png",
+   "normals": "foundry_near_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      180
+     ],
+     "offset": [
+      0,
+      360
+     ]
+    }
+   ]
+  },
+  "front": {
+   "sheet": "foundry_front.png",
+   "normals": "foundry_front_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      540
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "gears": {
+   "sheet": "foundry_gears.png",
+   "normals": "foundry_gears_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 7,
+     "region": [
+      0,
+      0,
+      917,
+      305
+     ],
+     "offset": [
+      136,
+      0
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      918,
+      0,
+      918,
+      305
+     ],
+     "offset": [
+      136,
+      0
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1837,
+      0,
+      918,
+      304
+     ],
+     "offset": [
+      136,
+      0
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      2756,
+      0,
+      918,
+      305
+     ],
+     "offset": [
+      136,
+      0
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      3675,
+      0,
+      917,
+      305
+     ],
+     "offset": [
+      136,
+      0
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      4593,
+      0,
+      918,
+      305
+     ],
+     "offset": [
+      136,
+      0
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      5512,
+      0,
+      918,
+      304
+     ],
+     "offset": [
+      136,
+      0
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      6431,
+      0,
+      918,
+      305
+     ],
+     "offset": [
+      136,
+      0
+     ]
+    }
+   ]
+  },
+  "fire": {
+   "sheet": "foundry_fire.png",
+   "normals": "foundry_fire_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 6,
+     "region": [
+      0,
+      0,
+      1241,
+      328
+     ],
+     "offset": [
+      20,
+      212
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      1242,
+      0,
+      1255,
+      328
+     ],
+     "offset": [
+      18,
+      212
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      2498,
+      0,
+      1254,
+      328
+     ],
+     "offset": [
+      25,
+      212
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      3753,
+      0,
+      1210,
+      328
+     ],
+     "offset": [
+      32,
+      212
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      4964,
+      0,
+      1258,
+      328
+     ],
+     "offset": [
+      0,
+      212
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      6223,
+      0,
+      1264,
+      328
+     ],
+     "offset": [
+      4,
+      212
+     ]
+    }
+   ]
+  }
+ }
+}

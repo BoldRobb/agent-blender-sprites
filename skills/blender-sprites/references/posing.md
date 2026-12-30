@@ -44,6 +44,10 @@ through the back. In `animate`, `wind=(-0.05, 0)` blows it backwards while runni
 
 Six drawings, 50 to 60 ticks. Hips a little down and up, the chest later, the head against it, the weapon last. If only the cloth moves, it is a scarecrow.
 
+## In between
+
+`mix(a, b, t)` blends angles, so planted feet drift when two poses are far apart. Then blend the numbers you give to `stance` or your own function and let the legs find the ground again.
+
 ## Look for
 
 - a foot that sinks, floats or slides

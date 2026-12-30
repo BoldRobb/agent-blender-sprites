@@ -10,9 +10,11 @@
   -58
  ],
  "ticksPerSecond": 60,
+ "glowing": [],
  "animations": {
   "idle": {
    "sheet": "fox_idle.png",
+   "normals": "fox_idle_n.png",
    "loop": true,
    "frames": [
     {
@@ -97,6 +99,7 @@
   },
   "run": {
    "sheet": "fox_run.png",
+   "normals": "fox_run_n.png",
    "loop": true,
    "frames": [
     {
@@ -207,6 +210,7 @@
   },
   "pounce": {
    "sheet": "fox_pounce.png",
+   "normals": "fox_pounce_n.png",
    "loop": false,
    "frames": [
     {

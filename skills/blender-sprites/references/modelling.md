@@ -48,3 +48,17 @@ Sparks, a flame, a flash: a bone in `hidden`, seen only in poses with `visible=(
 4. Face, then small lights.
 
 Render after each. A mistake in 1 costs a minute there and an hour after 4.
+
+## Textures
+
+`c.textures = {"scale": ("scales", 3.4, 0.5)}` marks a material: the kind, the size of one mark in units, how strong it is. It only moves the border between two tones, so the palette stays.
+
+| Kind | For | Try |
+|---|---|---|
+| `scales` | reptiles, roofs, mail | 2.8 to 3.6, 0.4 to 0.5 |
+| `hammered` | moss, beaten metal, bark with lumps | 2 to 5, 0.3 |
+| `cracks` | stone, old bone, dry earth | 5 to 9, 0.35 to 0.55 |
+| `scratches` | worn steel, along the piece | 1, 0.45 |
+| `grain` | horn, wood, cloth, along the piece | 1.6, 0.2 |
+
+A mark smaller than two pixels turns into noise. Skin, faces and everything that glows look better without.

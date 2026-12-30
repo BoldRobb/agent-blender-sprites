@@ -6,7 +6,7 @@ import math
 import pathlib
 import sys
 
-sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "skills/scripted-sprites/scripts"))
+sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "skills/blender-sprites/scripts"))
 
 from creature import Creature, run  # noqa: E402
 from poses import blow, tentacle  # noqa: E402

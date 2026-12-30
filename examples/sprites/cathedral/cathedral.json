@@ -1,0 +1,220 @@
+{
+ "name": "cathedral",
+ "canvas": [
+  1280,
+  540
+ ],
+ "density": 2,
+ "foot": [
+  -320.0,
+  -239
+ ],
+ "ticksPerSecond": 60,
+ "glowing": [
+  "#152462",
+  "#2546a0",
+  "#2c1a62",
+  "#3f7ad0",
+  "#46608f",
+  "#4a1038",
+  "#4c2c92",
+  "#5a1414",
+  "#6283b0",
+  "#6a3420",
+  "#7a4cbc",
+  "#7f97bd",
+  "#86204c",
+  "#86c2f0",
+  "#8ba3c6",
+  "#8babd0",
+  "#9ab2d0",
+  "#a02c18",
+  "#a9c0da",
+  "#b06a2a",
+  "#b4321a",
+  "#b48ce0",
+  "#b4cfe6",
+  "#c23c56",
+  "#cfe0ec",
+  "#e4a84a",
+  "#e6f0f4",
+  "#e8641e",
+  "#f07828",
+  "#f08c78",
+  "#ffa234",
+  "#ffb03c",
+  "#ffd070",
+  "#ffd860",
+  "#ffd866",
+  "#ffe49c",
+  "#fff2b4",
+  "#fffef0"
+ ],
+ "animations": {
+  "far": {
+   "sheet": "cathedral_far.png",
+   "normals": "cathedral_far_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      496
+     ],
+     "offset": [
+      0,
+      10
+     ]
+    }
+   ]
+  },
+  "mid": {
+   "sheet": "cathedral_mid.png",
+   "normals": "cathedral_mid_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      506
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "near": {
+   "sheet": "cathedral_near.png",
+   "normals": "cathedral_near_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      540
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "front": {
+   "sheet": "cathedral_front.png",
+   "normals": "cathedral_front_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      540
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "fire": {
+   "sheet": "cathedral_fire.png",
+   "normals": "cathedral_fire_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 6,
+     "region": [
+      0,
+      0,
+      1191,
+      374
+     ],
+     "offset": [
+      46,
+      98
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      1192,
+      0,
+      1191,
+      374
+     ],
+     "offset": [
+      46,
+      98
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      2384,
+      0,
+      1192,
+      372
+     ],
+     "offset": [
+      45,
+      100
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      3577,
+      0,
+      1192,
+      376
+     ],
+     "offset": [
+      45,
+      96
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      4770,
+      0,
+      1192,
+      374
+     ],
+     "offset": [
+      45,
+      98
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      5963,
+      0,
+      1192,
+      375
+     ],
+     "offset": [
+      45,
+      97
+     ]
+    }
+   ]
+  }
+ }
+}

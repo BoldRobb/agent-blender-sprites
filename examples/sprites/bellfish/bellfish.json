@@ -10,9 +10,16 @@
   -90
  ],
  "ticksPerSecond": 60,
+ "glowing": [
+  "#38c6cf",
+  "#8ff2e4",
+  "#e2fff2",
+  "#ffffff"
+ ],
  "animations": {
   "drift": {
    "sheet": "bellfish_drift.png",
+   "normals": "bellfish_drift_n.png",
    "loop": true,
    "frames": [
     {
@@ -149,6 +156,7 @@
   },
   "lash": {
    "sheet": "bellfish_lash.png",
+   "normals": "bellfish_lash_n.png",
    "loop": false,
    "frames": [
     {

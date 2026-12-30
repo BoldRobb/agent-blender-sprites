@@ -10,9 +10,17 @@
   -86
  ],
  "ticksPerSecond": 60,
+ "glowing": [
+  "#c8431d",
+  "#f27a26",
+  "#ffb43d",
+  "#ffe07a",
+  "#fffbd6"
+ ],
  "animations": {
   "idle": {
    "sheet": "lamplighter_idle.png",
+   "normals": "lamplighter_idle_n.png",
    "loop": true,
    "frames": [
     {
@@ -97,6 +105,7 @@
   },
   "walk": {
    "sheet": "lamplighter_walk.png",
+   "normals": "lamplighter_walk_n.png",
    "loop": true,
    "frames": [
     {
@@ -207,6 +216,7 @@
   },
   "blow": {
    "sheet": "lamplighter_blow.png",
+   "normals": "lamplighter_blow_n.png",
    "loop": false,
    "frames": [
     {

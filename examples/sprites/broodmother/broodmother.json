@@ -1,0 +1,736 @@
+{
+ "name": "broodmother",
+ "canvas": [
+  800,
+  480
+ ],
+ "density": 2,
+ "foot": [
+  -170.0,
+  -232
+ ],
+ "ticksPerSecond": 60,
+ "glowing": [
+  "#260a2e",
+  "#2e1459",
+  "#451c80",
+  "#4f1540",
+  "#5a2580",
+  "#632ba6",
+  "#651a72",
+  "#7d1f8c",
+  "#8d4acb",
+  "#982689",
+  "#a52d50",
+  "#c04aa8",
+  "#cc4092",
+  "#d13bb4",
+  "#d94f3f",
+  "#df761f",
+  "#f07aa4",
+  "#f5823a",
+  "#f99f2e",
+  "#ff86d8",
+  "#ff9a2a",
+  "#ffb65c",
+  "#ffc24a",
+  "#ffc64f",
+  "#ffd04c",
+  "#ffe07e",
+  "#ffe0f6",
+  "#ffe3f4",
+  "#ffe491",
+  "#fff0b0",
+  "#fff1c4",
+  "#fff4ac",
+  "#fff5c0",
+  "#ffffff"
+ ],
+ "animations": {
+  "idle": {
+   "sheet": "broodmother_idle.png",
+   "normals": "broodmother_idle_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 9,
+     "region": [
+      0,
+      0,
+      542,
+      320
+     ],
+     "offset": [
+      96,
+      144
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      543,
+      0,
+      550,
+      319
+     ],
+     "offset": [
+      96,
+      145
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      1094,
+      0,
+      554,
+      318
+     ],
+     "offset": [
+      96,
+      146
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      1649,
+      0,
+      551,
+      318
+     ],
+     "offset": [
+      96,
+      146
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      2201,
+      0,
+      547,
+      319
+     ],
+     "offset": [
+      93,
+      145
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      2749,
+      0,
+      540,
+      320
+     ],
+     "offset": [
+      91,
+      144
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      3290,
+      0,
+      535,
+      321
+     ],
+     "offset": [
+      92,
+      143
+     ]
+    },
+    {
+     "ticks": 9,
+     "region": [
+      3826,
+      0,
+      536,
+      321
+     ],
+     "offset": [
+      94,
+      143
+     ]
+    }
+   ]
+  },
+  "walk": {
+   "sheet": "broodmother_walk.png",
+   "normals": "broodmother_walk_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 7,
+     "region": [
+      0,
+      0,
+      565,
+      319
+     ],
+     "offset": [
+      70,
+      145
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      566,
+      0,
+      574,
+      316
+     ],
+     "offset": [
+      61,
+      148
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1141,
+      0,
+      558,
+      332
+     ],
+     "offset": [
+      78,
+      132
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1700,
+      0,
+      534,
+      333
+     ],
+     "offset": [
+      102,
+      131
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      2235,
+      0,
+      537,
+      325
+     ],
+     "offset": [
+      98,
+      139
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      2773,
+      0,
+      544,
+      323
+     ],
+     "offset": [
+      90,
+      141
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      3318,
+      0,
+      543,
+      322
+     ],
+     "offset": [
+      91,
+      142
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      3862,
+      0,
+      552,
+      324
+     ],
+     "offset": [
+      83,
+      140
+     ]
+    }
+   ]
+  },
+  "strike": {
+   "sheet": "broodmother_strike.png",
+   "normals": "broodmother_strike_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 5,
+     "region": [
+      0,
+      0,
+      513,
+      320
+     ],
+     "offset": [
+      89,
+      144
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      514,
+      0,
+      494,
+      321
+     ],
+     "offset": [
+      84,
+      143
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      1009,
+      0,
+      511,
+      446
+     ],
+     "offset": [
+      71,
+      18
+     ]
+    },
+    {
+     "ticks": 14,
+     "region": [
+      1521,
+      0,
+      483,
+      459
+     ],
+     "offset": [
+      62,
+      5
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      2005,
+      0,
+      504,
+      445
+     ],
+     "offset": [
+      82,
+      19
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      2510,
+      0,
+      599,
+      400
+     ],
+     "offset": [
+      96,
+      64
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      3110,
+      0,
+      679,
+      308
+     ],
+     "offset": [
+      96,
+      156
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      3790,
+      0,
+      680,
+      308
+     ],
+     "offset": [
+      96,
+      156
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      4471,
+      0,
+      669,
+      311
+     ],
+     "offset": [
+      96,
+      153
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      5141,
+      0,
+      672,
+      316
+     ],
+     "offset": [
+      96,
+      148
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      5814,
+      0,
+      672,
+      318
+     ],
+     "offset": [
+      96,
+      146
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      6487,
+      0,
+      672,
+      320
+     ],
+     "offset": [
+      96,
+      144
+     ]
+    }
+   ]
+  },
+  "spit": {
+   "sheet": "broodmother_spit.png",
+   "normals": "broodmother_spit_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 6,
+     "region": [
+      0,
+      0,
+      519,
+      321
+     ],
+     "offset": [
+      83,
+      143
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      520,
+      0,
+      503,
+      320
+     ],
+     "offset": [
+      75,
+      144
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      1024,
+      0,
+      572,
+      333
+     ],
+     "offset": [
+      69,
+      131
+     ]
+    },
+    {
+     "ticks": 6,
+     "region": [
+      1597,
+      0,
+      592,
+      392
+     ],
+     "offset": [
+      66,
+      72
+     ]
+    },
+    {
+     "ticks": 12,
+     "region": [
+      2190,
+      0,
+      592,
+      419
+     ],
+     "offset": [
+      65,
+      45
+     ]
+    },
+    {
+     "ticks": 2,
+     "region": [
+      2783,
+      0,
+      582,
+      454
+     ],
+     "offset": [
+      96,
+      10
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      3366,
+      0,
+      583,
+      442
+     ],
+     "offset": [
+      96,
+      22
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      3950,
+      0,
+      579,
+      440
+     ],
+     "offset": [
+      96,
+      24
+     ]
+    },
+    {
+     "ticks": 4,
+     "region": [
+      4530,
+      0,
+      632,
+      415
+     ],
+     "offset": [
+      96,
+      49
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      5163,
+      0,
+      678,
+      369
+     ],
+     "offset": [
+      96,
+      95
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      5842,
+      0,
+      682,
+      317
+     ],
+     "offset": [
+      96,
+      147
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      6525,
+      0,
+      684,
+      319
+     ],
+     "offset": [
+      96,
+      145
+     ]
+    }
+   ]
+  },
+  "scream": {
+   "sheet": "broodmother_scream.png",
+   "normals": "broodmother_scream_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 6,
+     "region": [
+      0,
+      0,
+      496,
+      319
+     ],
+     "offset": [
+      87,
+      145
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      497,
+      0,
+      494,
+      318
+     ],
+     "offset": [
+      81,
+      146
+     ]
+    },
+    {
+     "ticks": 10,
+     "region": [
+      992,
+      0,
+      496,
+      318
+     ],
+     "offset": [
+      79,
+      146
+     ]
+    },
+    {
+     "ticks": 3,
+     "region": [
+      1489,
+      0,
+      591,
+      449
+     ],
+     "offset": [
+      43,
+      15
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      2081,
+      0,
+      576,
+      433
+     ],
+     "offset": [
+      43,
+      31
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      2658,
+      0,
+      598,
+      449
+     ],
+     "offset": [
+      42,
+      15
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      3257,
+      0,
+      643,
+      433
+     ],
+     "offset": [
+      42,
+      31
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      3901,
+      0,
+      686,
+      449
+     ],
+     "offset": [
+      43,
+      15
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      4588,
+      0,
+      643,
+      438
+     ],
+     "offset": [
+      86,
+      26
+     ]
+    },
+    {
+     "ticks": 8,
+     "region": [
+      5232,
+      0,
+      635,
+      438
+     ],
+     "offset": [
+      94,
+      26
+     ]
+    }
+   ]
+  }
+ }
+}

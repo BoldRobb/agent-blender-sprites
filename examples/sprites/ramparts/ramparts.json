@@ -1,0 +1,313 @@
+{
+ "name": "ramparts",
+ "canvas": [
+  1280,
+  540
+ ],
+ "density": 2,
+ "foot": [
+  -320.0,
+  -239
+ ],
+ "ticksPerSecond": 60,
+ "glowing": [
+  "#d07a50",
+  "#d83c1c",
+  "#e8843c",
+  "#eca05c",
+  "#ee5a20",
+  "#f87828",
+  "#ff9a30",
+  "#ff9a3a",
+  "#ffb452",
+  "#ffb63e",
+  "#ffc878",
+  "#ffcc54",
+  "#ffdc8c",
+  "#ffe07c",
+  "#ffe2a4",
+  "#ffe690",
+  "#fff4bc",
+  "#fff4cc",
+  "#fffbe0",
+  "#ffffff"
+ ],
+ "animations": {
+  "far": {
+   "sheet": "ramparts_far.png",
+   "normals": "ramparts_far_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      440
+     ],
+     "offset": [
+      0,
+      100
+     ]
+    }
+   ]
+  },
+  "mid": {
+   "sheet": "ramparts_mid.png",
+   "normals": "ramparts_mid_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      537
+     ],
+     "offset": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  "near": {
+   "sheet": "ramparts_near.png",
+   "normals": "ramparts_near_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      230
+     ],
+     "offset": [
+      0,
+      310
+     ]
+    }
+   ]
+  },
+  "front": {
+   "sheet": "ramparts_front.png",
+   "normals": "ramparts_front_n.png",
+   "loop": false,
+   "frames": [
+    {
+     "ticks": 1,
+     "region": [
+      0,
+      0,
+      1280,
+      540
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "flags": {
+   "sheet": "ramparts_flags.png",
+   "normals": "ramparts_flags_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 7,
+     "region": [
+      0,
+      0,
+      1242,
+      137
+     ],
+     "offset": [
+      30,
+      15
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      1243,
+      0,
+      1239,
+      138
+     ],
+     "offset": [
+      30,
+      15
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      2483,
+      0,
+      1240,
+      139
+     ],
+     "offset": [
+      30,
+      15
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      3724,
+      0,
+      1244,
+      141
+     ],
+     "offset": [
+      30,
+      15
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      4969,
+      0,
+      1247,
+      142
+     ],
+     "offset": [
+      30,
+      15
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      6217,
+      0,
+      1248,
+      137
+     ],
+     "offset": [
+      30,
+      15
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      7466,
+      0,
+      1249,
+      139
+     ],
+     "offset": [
+      30,
+      15
+     ]
+    },
+    {
+     "ticks": 7,
+     "region": [
+      8716,
+      0,
+      1247,
+      137
+     ],
+     "offset": [
+      30,
+      15
+     ]
+    }
+   ]
+  },
+  "fire": {
+   "sheet": "ramparts_fire.png",
+   "normals": "ramparts_fire_n.png",
+   "loop": true,
+   "frames": [
+    {
+     "ticks": 5,
+     "region": [
+      0,
+      0,
+      1177,
+      96
+     ],
+     "offset": [
+      57,
+      283
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      1178,
+      0,
+      1175,
+      94
+     ],
+     "offset": [
+      57,
+      285
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      2354,
+      0,
+      1175,
+      95
+     ],
+     "offset": [
+      57,
+      284
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      3530,
+      0,
+      1179,
+      99
+     ],
+     "offset": [
+      57,
+      280
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      4710,
+      0,
+      1183,
+      99
+     ],
+     "offset": [
+      58,
+      280
+     ]
+    },
+    {
+     "ticks": 5,
+     "region": [
+      5894,
+      0,
+      1175,
+      98
+     ],
+     "offset": [
+      58,
+      281
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,103 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/foundry/foundry_far.png" id="far"]
+[ext_resource type="Texture2D" path="res://sprites/foundry/foundry_mid.png" id="mid"]
+[ext_resource type="Texture2D" path="res://sprites/foundry/foundry_near.png" id="near"]
+[ext_resource type="Texture2D" path="res://sprites/foundry/foundry_front.png" id="front"]
+[ext_resource type="Texture2D" path="res://sprites/foundry/foundry_gears.png" id="gears"]
+[ext_resource type="Texture2D" path="res://sprites/foundry/foundry_fire.png" id="fire"]
+
+[sub_resource type="AtlasTexture" id="far_0"]
+atlas = ExtResource("far")
+region = Rect2(0, 0, 1280, 506)
+margin = Rect2(0, 0, 0, 34)
+
+[sub_resource type="AtlasTexture" id="mid_0"]
+atlas = ExtResource("mid")
+region = Rect2(0, 0, 1280, 506)
+margin = Rect2(0, 0, 0, 34)
+
+[sub_resource type="AtlasTexture" id="near_0"]
+atlas = ExtResource("near")
+region = Rect2(0, 0, 1280, 180)
+margin = Rect2(0, 360, 0, 360)
+
+[sub_resource type="AtlasTexture" id="front_0"]
+atlas = ExtResource("front")
+region = Rect2(0, 0, 1280, 540)
+margin = Rect2(0, 0, 0, 0)
+
+[sub_resource type="AtlasTexture" id="gears_0"]
+atlas = ExtResource("gears")
+region = Rect2(0, 0, 917, 305)
+margin = Rect2(136, 0, 363, 235)
+
+[sub_resource type="AtlasTexture" id="gears_1"]
+atlas = ExtResource("gears")
+region = Rect2(918, 0, 918, 305)
+margin = Rect2(136, 0, 362, 235)
+
+[sub_resource type="AtlasTexture" id="gears_2"]
+atlas = ExtResource("gears")
+region = Rect2(1837, 0, 918, 304)
+margin = Rect2(136, 0, 362, 236)
+
+[sub_resource type="AtlasTexture" id="gears_3"]
+atlas = ExtResource("gears")
+region = Rect2(2756, 0, 918, 305)
+margin = Rect2(136, 0, 362, 235)
+
+[sub_resource type="AtlasTexture" id="gears_4"]
+atlas = ExtResource("gears")
+region = Rect2(3675, 0, 917, 305)
+margin = Rect2(136, 0, 363, 235)
+
+[sub_resource type="AtlasTexture" id="gears_5"]
+atlas = ExtResource("gears")
+region = Rect2(4593, 0, 918, 305)
+margin = Rect2(136, 0, 362, 235)
+
+[sub_resource type="AtlasTexture" id="gears_6"]
+atlas = ExtResource("gears")
+region = Rect2(5512, 0, 918, 304)
+margin = Rect2(136, 0, 362, 236)
+
+[sub_resource type="AtlasTexture" id="gears_7"]
+atlas = ExtResource("gears")
+region = Rect2(6431, 0, 918, 305)
+margin = Rect2(136, 0, 362, 235)
+
+[sub_resource type="AtlasTexture" id="fire_0"]
+atlas = ExtResource("fire")
+region = Rect2(0, 0, 1241, 328)
+margin = Rect2(20, 212, 39, 212)
+
+[sub_resource type="AtlasTexture" id="fire_1"]
+atlas = ExtResource("fire")
+region = Rect2(1242, 0, 1255, 328)
+margin = Rect2(18, 212, 25, 212)
+
+[sub_resource type="AtlasTexture" id="fire_2"]
+atlas = ExtResource("fire")
+region = Rect2(2498, 0, 1254, 328)
+margin = Rect2(25, 212, 26, 212)
+
+[sub_resource type="AtlasTexture" id="fire_3"]
+atlas = ExtResource("fire")
+region = Rect2(3753, 0, 1210, 328)
+margin = Rect2(32, 212, 70, 212)
+
+[sub_resource type="AtlasTexture" id="fire_4"]
+atlas = ExtResource("fire")
+region = Rect2(4964, 0, 1258, 328)
+margin = Rect2(0, 212, 22, 212)
+
+[sub_resource type="AtlasTexture" id="fire_5"]
+atlas = ExtResource("fire")
+region = Rect2(6223, 0, 1264, 328)
+margin = Rect2(4, 212, 16, 212)
+
+[resource]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("far_0")}], "loop": false, "name": &"far", "speed": 60.0}, {"frames": [{"duration": 1.0, "texture": SubResource("mid_0")}], "loop": false, "name": &"mid", "speed": 60.0}, {"frames": [{"duration": 1.0, "texture": SubResource("near_0")}], "loop": false, "name": &"near", "speed": 60.0}, {"frames": [{"duration": 1.0, "texture": SubResource("front_0")}], "loop": false, "name": &"front", "speed": 60.0}, {"frames": [{"duration": 7.0, "texture": SubResource("gears_0")}, {"duration": 7.0, "texture": SubResource("gears_1")}, {"duration": 7.0, "texture": SubResource("gears_2")}, {"duration": 7.0, "texture": SubResource("gears_3")}, {"duration": 7.0, "texture": SubResource("gears_4")}, {"duration": 7.0, "texture": SubResource("gears_5")}, {"duration": 7.0, "texture": SubResource("gears_6")}, {"duration": 7.0, "texture": SubResource("gears_7")}], "loop": true, "name": &"gears", "speed": 60.0}, {"frames": [{"duration": 6.0, "texture": SubResource("fire_0")}, {"duration": 6.0, "texture": SubResource("fire_1")}, {"duration": 6.0, "texture": SubResource("fire_2")}, {"duration": 6.0, "texture": SubResource("fire_3")}, {"duration": 6.0, "texture": SubResource("fire_4")}, {"duration": 6.0, "texture": SubResource("fire_5")}], "loop": true, "name": &"fire", "speed": 60.0}]
+metadata/density = 2
+metadata/foot = Vector2(-320, -239)
